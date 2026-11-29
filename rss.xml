@@ -15,7 +15,55 @@
       <width>128</width>
       <height>128</height>
     </image>
-    <lastBuildDate>Sun, 29 Nov 2026 18:47:00 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 02:47:00 +0800</lastBuildDate>
+    <item>
+      <title>TrojanMaxxing：用权重空间编程一次性给 VLM 植入后门</title>
+      <link>https://arxiv.org/abs/2611.27425</link>
+      <guid isPermaLink="false">urn:zhiyike:news:6e18d8bf250e27b9769b5288</guid>
+      <pubDate>Mon, 30 Nov 2026 01:12:00 +0800</pubDate>
+      <category>事件</category>
+      <description>&lt;p&gt;研究者用 Claude 等智能体直接改权重，无需训练即可给视觉语言模型植入后门。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://arxiv.org/abs/2611.27425"&gt;HN 热议&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”</title>
+      <link>https://www.qbitai.com/2026/11/513767.html</link>
+      <guid isPermaLink="false">urn:zhiyike:news:216a544657adddc1c1d013eb</guid>
+      <pubDate>Sun, 29 Nov 2026 22:27:00 +0800</pubDate>
+      <category>观点</category>
+      <description>&lt;p&gt;OpenAI科学家Noam Brown称AI进步太快，优秀学生应直接辍学加入AI实验室。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://www.qbitai.com/2026/11/513767.html"&gt;量子位&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>众包 AI 智能体集群公开挑战 P vs NP 难题</title>
+      <link>https://pequalnp.com/pnp</link>
+      <guid isPermaLink="false">urn:zhiyike:news:41631e03d3a85f502370e491</guid>
+      <pubDate>Sun, 29 Nov 2026 21:43:00 +0800</pubDate>
+      <category>事件</category>
+      <description>&lt;p&gt;一个由数百个 AI 智能体组成的集群正公开协作攻关 P vs NP 问题。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://pequalnp.com/pnp"&gt;HN 热议&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>0.5B参数模型一次推理，还原千帧四维时空：上海AI Lab开源四维基础模型π⁴</title>
+      <link>https://jigou.jiqizhixin.com/articles/2026-11-29-10</link>
+      <guid isPermaLink="false">urn:zhiyike:news:9dd9eedcff111f8b6a95eeeb</guid>
+      <pubDate>Sun, 29 Nov 2026 20:45:00 +0800</pubDate>
+      <category>模型</category>
+      <description>&lt;p&gt;上海AI Lab开源约0.5B参数四维视觉基础模型，一次前向完成重建与跟踪。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://jigou.jiqizhixin.com/articles/2026-11-29-10"&gt;机器之心&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>纯国产算力训出的285B智能体，真能干活吗？实测来了</title>
+      <link>https://jigou.jiqizhixin.com/articles/2026-11-29-9</link>
+      <guid isPermaLink="false">urn:zhiyike:news:e03376736b4f74fda61c0d62</guid>
+      <pubDate>Sun, 29 Nov 2026 20:42:00 +0800</pubDate>
+      <category>模型</category>
+      <description>&lt;p&gt;中国电信开源285B模型Xing4.1-Preview，全程昇腾910C训练，实测代码与3D场景生成。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://jigou.jiqizhixin.com/articles/2026-11-29-9"&gt;机器之心&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AI奇点已经到来？马斯克：Yes</title>
+      <link>https://jigou.jiqizhixin.com/articles/2026-11-29-8</link>
+      <guid isPermaLink="false">urn:zhiyike:news:4f767196222dbe8b4b476f33</guid>
+      <pubDate>Sun, 29 Nov 2026 20:32:00 +0800</pubDate>
+      <category>观点</category>
+      <description>&lt;p&gt;马斯克与Anthropic联创Jack Clark先后表态，称技术奇点已经开始。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://jigou.jiqizhixin.com/articles/2026-11-29-8"&gt;机器之心&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>「中国科技第一展」上的安徽声音：合肥00后创业团队登台高交会，谈机器人「小脑」为何不能交给云端</title>
       <link>https://jigou.jiqizhixin.com/articles/2026-11-29-5</link>
@@ -767,54 +815,6 @@
       <pubDate>Thu, 26 Nov 2026 21:07:00 +0800</pubDate>
       <category>模型</category>
       <description>&lt;p&gt;VAST推出Tripo H3.5 Preview，最高500万面原生水密网格，素模盲评胜率是第二名2.3倍。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://mp.weixin.qq.com/s/UslS5EMnFIDmyCQ4EzGy-A"&gt;官方微信&lt;/a&gt; · &lt;a href="https://jigou.jiqizhixin.com/articles/2026-11-26-13"&gt;机器之心&lt;/a&gt; · &lt;a href="https://ai-bot.cn/tripo-h3-5-preview/"&gt;AI 工具集原文&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>传RSA已被OpenAI与Anthropic攻破，互联网加密要变天了？</title>
-      <link>https://jigou.jiqizhixin.com/articles/2026-11-26-12</link>
-      <guid isPermaLink="false">urn:zhiyike:news:dab5667799c4f19517421291</guid>
-      <pubDate>Thu, 26 Nov 2026 20:48:00 +0800</pubDate>
-      <category>事件</category>
-      <description>&lt;p&gt;Aaronson爆料称两家AI实验室或已找到经典计算机多项式时间整数分解方法。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://jigou.jiqizhixin.com/articles/2026-11-26-12"&gt;机器之心&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AI 3D界的“X光”来了！一图直出巴洛克雕塑，3D打印开箱即用</title>
-      <link>https://www.qbitai.com/2026/11/512981.html</link>
-      <guid isPermaLink="false">urn:zhiyike:news:1835d7999309949770c8cb2a</guid>
-      <pubDate>Thu, 26 Nov 2026 20:39:00 +0800</pubDate>
-      <category>模型</category>
-      <description>&lt;p&gt;VAST推出新一代高精度AI 3D基座模型Tripo H3.5 Preview，已上线Tripo Studio国际版。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://www.qbitai.com/2026/11/512981.html"&gt;量子位&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>钛虎机器人推出轻量化关节模组 Lite-1系列，为人形机器人量产释放设计空间</title>
-      <link>https://jigou.jiqizhixin.com/articles/2026-11-26-10</link>
-      <guid isPermaLink="false">urn:zhiyike:news:284538ff8ae0e5833153908f</guid>
-      <pubDate>Thu, 26 Nov 2026 20:11:00 +0800</pubDate>
-      <category>产品</category>
-      <description>&lt;p&gt;钛虎机器人推出Lite-1系列关节模组，5种规格外径覆盖40至80毫米，面向人形机器人量产。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://jigou.jiqizhixin.com/articles/2026-11-26-10"&gt;机器之心&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>llama.cpp × AMD 基准测试面板上线 Hugging Face，覆盖 Ryzen 与 Radeon</title>
-      <link>https://huggingface.co/blog/ggml-org/llamacpp-amd-bench</link>
-      <guid isPermaLink="false">urn:zhiyike:news:672c411498228ba4302dc0d2</guid>
-      <pubDate>Thu, 26 Nov 2026 19:37:00 +0800</pubDate>
-      <category>产品</category>
-      <description>&lt;p&gt;llama.cpp 与 AMD 联合推出基准面板，可追踪本地推理性能&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"&gt;HuggingFace&lt;/a&gt; · &lt;a href="https://malspark.com/blog/malicious-gguf-models-hugging-face/"&gt;HN 热议&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>90 秒自动换装补能，具微科技“潘多拉”支撑机器人无人化值守</title>
-      <link>https://www.qbitai.com/2026/11/512972.html</link>
-      <guid isPermaLink="false">urn:zhiyike:news:8e4816ba36c1225ff82a1770</guid>
-      <pubDate>Thu, 26 Nov 2026 18:07:00 +0800</pubDate>
-      <category>产品</category>
-      <description>&lt;p&gt;具微科技高交会首发模块化换装补能基站 MICBOT PANDORA，并线下首展移动底座 MOVENEW P3S。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://www.qbitai.com/2026/11/512972.html"&gt;量子位&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Google 要求 AI Agent 走 Workspace MCP 服务器，Gmail 服务器却无法发信</title>
-      <link>https://techstackups.com/articles/google-workspace-ai-agents-mcp/</link>
-      <guid isPermaLink="false">urn:zhiyike:news:c27cef273f4187e2d179198d</guid>
-      <pubDate>Thu, 26 Nov 2026 17:44:00 +0800</pubDate>
-      <category>产品</category>
-      <description>&lt;p&gt;Google 新条款要求 AI Agent 经 MCP 访问 Workspace，但 Gmail 服务器缺发信等工具&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://techstackups.com/articles/google-workspace-ai-agents-mcp/"&gt;HN 热议&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
