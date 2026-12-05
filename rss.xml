@@ -15,7 +15,31 @@
       <width>128</width>
       <height>128</height>
     </image>
-    <lastBuildDate>Sat, 05 Dec 2026 23:32:00 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 06:17:00 +0800</lastBuildDate>
+    <item>
+      <title>Anthropic 未践行自身理念：被指回避 AI 灭绝风险追问</title>
+      <link>https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals</link>
+      <guid isPermaLink="false">urn:zhiyike:news:3e0f2883f81b9ba8f2bc80f0</guid>
+      <pubDate>Sun, 06 Dec 2026 04:43:00 +0800</pubDate>
+      <category>观点</category>
+      <description>&lt;p&gt;一篇 LessWrong 热帖批评 Anthropic 言行不一，未全力阻止 AI 竞赛&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals"&gt;Lesswrong 官方&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>OpenAI 与 Anthropic 联合声明：新发现的加密漏洞并非迫在眉睫的威胁</title>
+      <link>https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/</link>
+      <guid isPermaLink="false">urn:zhiyike:news:878c9f648e2e21dfe8e7e260</guid>
+      <pubDate>Sun, 06 Dec 2026 04:22:00 +0800</pubDate>
+      <category>事件</category>
+      <description>&lt;p&gt;两家公司称发现的加密弱点是底层数学问题，一直存在，不构成即时威胁。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Mistral 推出 Vibe：面向超大型代码库的编程智能体</title>
+      <link>https://mistral.ai/products/vibe/</link>
+      <guid isPermaLink="false">urn:zhiyike:news:928f544938cf8f790a3d661e</guid>
+      <pubDate>Sat, 05 Dec 2026 23:38:00 +0800</pubDate>
+      <category>产品</category>
+      <description>&lt;p&gt;Mistral 发布编程智能体 Vibe，主打超大型代码库与长周期任务。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://mistral.ai/products/vibe/"&gt;Mistral AI&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>OpenAI连发6篇论文，庞加莱猜想最后一块拼图补齐了</title>
       <link>https://jigou.jiqizhixin.com/articles/2026-12-05-9</link>
@@ -73,6 +97,14 @@
       <description>&lt;p&gt;Anthropic 首次公开预训练损失曲线，并披露 3 个未发布内部模型。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://jigou.jiqizhixin.com/articles/2026-12-05-2"&gt;机器之心&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>OpenAI 开源 mcpfs：把 MCP 服务器挂载成只读文件系统</title>
+      <link>https://github.com/openai/mcpfs</link>
+      <guid isPermaLink="false">urn:zhiyike:news:8eb0cde72453ca7a0f83aea1</guid>
+      <pubDate>Sat, 05 Dec 2026 21:06:00 +0800</pubDate>
+      <category>产品</category>
+      <description>&lt;p&gt;OpenAI 发布开发者演示项目 mcpfs，用 FUSE 或 virtio-fs 挂载 MCP 服务器&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://github.com/openai/mcpfs"&gt;GitHub&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Claude预训练loss曲线公开！烧掉的算力远低预期</title>
       <link>https://www.qbitai.com/2026/12/515539.html</link>
       <guid isPermaLink="false">urn:zhiyike:news:a54442dd8831f0e40b0b823e</guid>
@@ -87,6 +119,14 @@
       <pubDate>Sat, 05 Dec 2026 17:13:00 +0800</pubDate>
       <category>事件</category>
       <description>&lt;p&gt;武汉理工前身研究者1999年投稿的CAPP论文，已讨论Agent记忆、协作与分工。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://www.qbitai.com/2026/12/515519.html"&gt;量子位&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>OpenAI 与 Anthropic 联合声明：发现互联网加密算法底层数学弱点</title>
+      <link>https://openai.com/index/joint-statement-recent-advances-cryptography</link>
+      <guid isPermaLink="false">urn:zhiyike:news:4a448a6fac3a9b777788d45b</guid>
+      <pubDate>Sat, 05 Dec 2026 17:00:00 +0800</pubDate>
+      <category>事件</category>
+      <description>&lt;p&gt;OpenAI 与 Anthropic 测试未发布模型时各自发现加密数学弱点，已上报美国政府。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://openai.com/index/joint-statement-recent-advances-cryptography"&gt;OpenAI&lt;/a&gt; · &lt;a href="https://www.anthropic.com/news/joint-statement-cryptography"&gt;Anthropic&lt;/a&gt; · &lt;a href="https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"&gt;The Verge&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Claude之父：黄仁勋是个贪婪的人</title>
@@ -150,7 +190,7 @@
       <guid isPermaLink="false">urn:zhiyike:news:30af0f0f54dc0b650e73d545</guid>
       <pubDate>Sat, 05 Dec 2026 08:08:00 +0800</pubDate>
       <category>产品</category>
-      <description>&lt;p&gt;YouTube 宣布完全由 AI 生成的音乐不能获得 Premium 订阅收入分成，上传者无法从中获利。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://www.ithome.com/1/037/340.htm"&gt;IT之家&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;YouTube 宣布完全由 AI 生成的音乐不能获得 Premium 订阅收入分成，上传者无法从中获利。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://www.ithome.com/1/037/340.htm"&gt;IT之家&lt;/a&gt; · &lt;a href="https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>谷歌CEO亲晒抗癌AI！48小时，培养皿里的癌细胞没了</title>
@@ -279,6 +319,54 @@
       <pubDate>Sat, 05 Dec 2026 00:00:00 +0800</pubDate>
       <category>模型</category>
       <description>&lt;p&gt;新基准用 89 道 MD 级红线检验 AI 能否交付可签字的机构级金融成果。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://www.minimax.io/blog/finance-last-exam"&gt;MiniMax&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>品牌指南模板：该包含哪些内容，附示例</title>
+      <link>https://lumalabs.ai/news/brand-guidelines-template</link>
+      <guid isPermaLink="false">urn:zhiyike:news:5c23e230c63ace3df743df97</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0800</pubDate>
+      <category>观点</category>
+      <description>&lt;p&gt;Luma 发文梳理品牌指南模板构成，并以 12 个品牌手册案例说明视觉识别如何文档化。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://lumalabs.ai/news/brand-guidelines-template"&gt;Luma&lt;/a&gt; · &lt;a href="https://lumalabs.ai/news/brand-book-examples"&gt;Luma&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>品牌色板：如何选定品牌色并在 AI 图像中保持一致</title>
+      <link>https://lumalabs.ai/news/brand-color-palette</link>
+      <guid isPermaLink="false">urn:zhiyike:news:aab21886ff0aac641c0412a7</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0800</pubDate>
+      <category>产品</category>
+      <description>&lt;p&gt;Luma 介绍用品牌套件与十六进制色码，让 AI 生成图像保持配色一致&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://lumalabs.ai/news/brand-color-palette"&gt;Luma&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Luma 谈 AI 内容品牌治理：审批、规则与护栏</title>
+      <link>https://lumalabs.ai/news/brand-governance-ai-content</link>
+      <guid isPermaLink="false">urn:zhiyike:news:9cc7d077f09e844f21c1404f</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0800</pubDate>
+      <category>观点</category>
+      <description>&lt;p&gt;Luma 提出用品牌知识、质量标准与审计追踪三层体系治理 AI 生成内容。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://lumalabs.ai/news/brand-governance-ai-content"&gt;Luma&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>创意简报模板：设计团队如何同时向人和 AI 下达简报</title>
+      <link>https://lumalabs.ai/news/creative-brief-template</link>
+      <guid isPermaLink="false">urn:zhiyike:news:99cb4fd1798e437dc3ac35cc</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0800</pubDate>
+      <category>观点</category>
+      <description>&lt;p&gt;Luma 发布创意简报指南，讲设计团队如何用同一份简报约束人和 AI 的产出。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://lumalabs.ai/news/creative-brief-template"&gt;Luma&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Luma AI 表情表教程：用 AI 生成角色表情表并保持角色一致性</title>
+      <link>https://lumalabs.ai/news/expression-sheet</link>
+      <guid isPermaLink="false">urn:zhiyike:news:895adf1c0035617bac4ad318</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0800</pubDate>
+      <category>产品</category>
+      <description>&lt;p&gt;Luma 发布教程，讲如何用 AI 从一张参考图生成角色表情表并保持角色一致。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://lumalabs.ai/news/expression-sheet"&gt;Luma&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Arcads 定价解析：2027 年订阅费用与积分消耗</title>
+      <link>https://lumalabs.ai/news/arcads-pricing</link>
+      <guid isPermaLink="false">urn:zhiyike:news:4d1f2e8648fa6308f3688a45</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0800</pubDate>
+      <category>产品</category>
+      <description>&lt;p&gt;Arcads 订阅价仅在应用内显示，第三方称 Starter 约 110 美元/月含 8000 积分。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://lumalabs.ai/news/arcads-pricing"&gt;Luma&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>康奈尔教授劝退：2027年，多数人没必要读AI博士</title>
@@ -727,94 +815,6 @@
       <pubDate>Thu, 03 Dec 2026 16:05:00 +0800</pubDate>
       <category>事件</category>
       <description>&lt;p&gt;八家科技巨头发联合声明，敦促组织加速迁移至NIST后量子密码标准。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://www.ifanr.com/1698121?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign"&gt;爱范儿&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>超40亿融资创纪录！OceanBase要破企业AI最难的「数据关」</title>
-      <link>https://www.qbitai.com/2026/12/514561.html</link>
-      <guid isPermaLink="false">urn:zhiyike:news:72fb5fa426ae3cc6cdb6f964</guid>
-      <pubDate>Thu, 03 Dec 2026 15:43:00 +0800</pubDate>
-      <category>事件</category>
-      <description>&lt;p&gt;OceanBase完成首轮融资超40亿元，投后估值有望超240亿元，刷新国内数据库行业单轮融资纪录。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://www.qbitai.com/2026/12/514561.html"&gt;量子位&lt;/a&gt; · &lt;a href="https://jigou.jiqizhixin.com/articles/2026-12-04-6"&gt;机器之心&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>这届「云计算春晚」，Agent站上C位</title>
-      <link>https://jigou.jiqizhixin.com/articles/2026-12-03-12</link>
-      <guid isPermaLink="false">urn:zhiyike:news:d645ee1e99ea42af6a406725</guid>
-      <pubDate>Thu, 03 Dec 2026 15:27:00 +0800</pubDate>
-      <category>模型</category>
-      <description>&lt;p&gt;亚马逊云科技 re:Invent 大会把整套云技术栈升级为面向 Agent 的基础设施&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://jigou.jiqizhixin.com/articles/2026-12-03-12"&gt;机器之心&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”</title>
-      <link>https://www.qbitai.com/2026/12/514545.html</link>
-      <guid isPermaLink="false">urn:zhiyike:news:64671523fee44e3bd8efba2f</guid>
-      <pubDate>Thu, 03 Dec 2026 14:41:00 +0800</pubDate>
-      <category>产品</category>
-      <description>&lt;p&gt;沐晨科技用五个产品搭建高阶数据与评测工程体系，11月单月业务规模约为1月的10倍。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://www.qbitai.com/2026/12/514545.html"&gt;量子位&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>字节跳动奖学金名单公布！全球 24 人获奖，首次有本科生入选</title>
-      <link>https://jigou.jiqizhixin.com/articles/2026-12-03-9</link>
-      <guid isPermaLink="false">urn:zhiyike:news:d54ba4cc3db8a5dda3589550</guid>
-      <pubDate>Thu, 03 Dec 2026 14:20:00 +0800</pubDate>
-      <category>事件</category>
-      <description>&lt;p&gt;字节跳动2026奖学金揭晓，24位青年研究者获奖，平均年龄25岁，首次面向全球开放申请。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://jigou.jiqizhixin.com/articles/2026-12-03-9"&gt;机器之心&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>这套转笔你的手会吗？中国团队RoboPSer突破灵巧手Sim2Real瓶颈，机器人成功率已达98%</title>
-      <link>https://jigou.jiqizhixin.com/articles/2026-12-03-8</link>
-      <guid isPermaLink="false">urn:zhiyike:news:6735cb3f036780b1fcd29fdf</guid>
-      <pubDate>Thu, 03 Dec 2026 14:10:00 +0800</pubDate>
-      <category>事件</category>
-      <description>&lt;p&gt;银河通用推出灵巧操作技术RoboPSer，让机器人完成多种高动态转笔并实现高可靠真机重复执行。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://jigou.jiqizhixin.com/articles/2026-12-03-8"&gt;机器之心&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>入职要老板审批，上班是个「e 人」，豆包工作 AI 同事让我们离不开了</title>
-      <link>https://mp.weixin.qq.com/s/y9A6x2d5jpQwMxlGwup3FA</link>
-      <guid isPermaLink="false">urn:zhiyike:news:7cc0302e9997bd9f3a82f620</guid>
-      <pubDate>Thu, 03 Dec 2026 12:41:00 +0800</pubDate>
-      <category>产品</category>
-      <description>&lt;p&gt;豆包工作将团队智能体升级为「豆包工作 AI 同事」，面向飞书企业客户全量开放，赠 14 天试用。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://mp.weixin.qq.com/s/y9A6x2d5jpQwMxlGwup3FA"&gt;官方微信&lt;/a&gt; · &lt;a href="https://www.ifanr.com/1698035?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign"&gt;爱范儿&lt;/a&gt; · &lt;a href="https://ai-bot.cn/coworker-doubao/"&gt;AI 工具集原文&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>ext：用 eBPF 思路给 Agent harness 加安全可验证扩展</title>
-      <link>https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/</link>
-      <guid isPermaLink="false">urn:zhiyike:news:d133e24db668c34ddaaa0872</guid>
-      <pubDate>Thu, 03 Dec 2026 11:55:00 +0800</pubDate>
-      <category>观点</category>
-      <description>&lt;p&gt;UT Austin 提出 ext，用 SMT 验证的受限策略钩子让 Agent 自我改进执行策略&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/"&gt;HN 热议&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>跳出通用定制之争 浙江人形“适配+”落地化工实验室</title>
-      <link>https://jigou.jiqizhixin.com/articles/2026-12-03-7</link>
-      <guid isPermaLink="false">urn:zhiyike:news:5f8950ad547a6ba8e9bee5c6</guid>
-      <pubDate>Thu, 03 Dec 2026 10:55:00 +0800</pubDate>
-      <category>产品</category>
-      <description>&lt;p&gt;浙江人形以“适配+”模式让具身机器人独立完成压力表全流程检定&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://jigou.jiqizhixin.com/articles/2026-12-03-7"&gt;机器之心&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>PICO发布全新MR旗舰产品PICO Space Pro，构建全新空间智能体验</title>
-      <link>https://jigou.jiqizhixin.com/articles/2026-12-03-6</link>
-      <guid isPermaLink="false">urn:zhiyike:news:7358c29be6d70d94ab9f1975</guid>
-      <pubDate>Thu, 03 Dec 2026 10:53:00 +0800</pubDate>
-      <category>产品</category>
-      <description>&lt;p&gt;PICO推出分体式MR旗舰PICO Space Pro，头显仅264克，首发沉浸视频模型Seedance Space。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://jigou.jiqizhixin.com/articles/2026-12-03-6"&gt;机器之心&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AI 大模型太耗电？中国科大团队让 DeepSeek 推理 GPU 能耗直降 42.2%</title>
-      <link>https://jigou.jiqizhixin.com/articles/2026-12-03-5</link>
-      <guid isPermaLink="false">urn:zhiyike:news:5d13502d767d989dea10607d</guid>
-      <pubDate>Thu, 03 Dec 2026 10:46:00 +0800</pubDate>
-      <category>事件</category>
-      <description>&lt;p&gt;中国科大联合南科大提出轻量级能效建模与优化框架 EMO，通过动态调频挖掘 GPU 时间余量节能。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://jigou.jiqizhixin.com/articles/2026-12-03-5"&gt;机器之心&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>零隙智能×奇点逃逸：让智能体优化推理引擎，330亿参数视频模型最快每3秒产出一条5秒视频</title>
-      <link>https://jigou.jiqizhixin.com/articles/2026-12-03-4</link>
-      <guid isPermaLink="false">urn:zhiyike:news:d007834ef36cb1d96ad4bf33</guid>
-      <pubDate>Thu, 03 Dec 2026 10:43:00 +0800</pubDate>
-      <category>产品</category>
-      <description>&lt;p&gt;零隙智能与奇点逃逸共建RSI闭环优化推理引擎Gapnil，8张RTX 5090上连续生成最快每3秒出片。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://jigou.jiqizhixin.com/articles/2026-12-03-4"&gt;机器之心&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
