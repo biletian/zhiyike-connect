@@ -15,7 +15,95 @@
       <width>128</width>
       <height>128</height>
     </image>
-    <lastBuildDate>Sat, 05 Dec 2026 14:02:00 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 23:32:00 +0800</lastBuildDate>
+    <item>
+      <title>OpenAI连发6篇论文，庞加莱猜想最后一块拼图补齐了</title>
+      <link>https://jigou.jiqizhixin.com/articles/2026-12-05-9</link>
+      <guid isPermaLink="false">urn:zhiyike:news:874d8368a149afc79bf5f5ad</guid>
+      <pubDate>Sat, 05 Dec 2026 23:12:00 +0800</pubDate>
+      <category>事件</category>
+      <description>&lt;p&gt;OpenAI 数学仓库一次性新增 6 篇手稿，双路线宣称证伪悬置半世纪的四维难题。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://jigou.jiqizhixin.com/articles/2026-12-05-9"&gt;机器之心&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>纯视觉模型能做文本推理吗？</title>
+      <link>https://jigou.jiqizhixin.com/articles/2026-12-05-8</link>
+      <guid isPermaLink="false">urn:zhiyike:news:e12e9adb5f23e591a2d61f7a</guid>
+      <pubDate>Sat, 05 Dec 2026 23:09:00 +0800</pubDate>
+      <category>模型</category>
+      <description>&lt;p&gt;上交与上海创智学院从零训练纯像素模型，首次在无文本通路下复现LLM三大现象。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://jigou.jiqizhixin.com/articles/2026-12-05-8"&gt;机器之心&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>亚马逊拿出1亿美元押注Lila Sciences：让AI寻找下一代新材料</title>
+      <link>https://jigou.jiqizhixin.com/articles/2026-12-05-7</link>
+      <guid isPermaLink="false">urn:zhiyike:news:07b5f860fc1ddc320cfb135f</guid>
+      <pubDate>Sat, 05 Dec 2026 23:04:00 +0800</pubDate>
+      <category>事件</category>
+      <description>&lt;p&gt;亚马逊与Lila Sciences合作，投入最高1亿美元用AI加速新材料研发。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://jigou.jiqizhixin.com/articles/2026-12-05-7"&gt;机器之心&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Odyssey CEO：我们造机器人的方式一直错了</title>
+      <link>https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation</link>
+      <guid isPermaLink="false">urn:zhiyike:news:53bfee31f92e4ab4f4c6a155</guid>
+      <pubDate>Sat, 05 Dec 2026 23:00:00 +0800</pubDate>
+      <category>观点</category>
+      <description>&lt;p&gt;Odyssey CEO 认为自驾车式窄AI走错路，靠海量视频训练的世界模型才能控制任意机器人。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"&gt;The Verge&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>P=BQP传言引爆全网，OpenAI科学家紧急辟谣</title>
+      <link>https://jigou.jiqizhixin.com/articles/2026-12-05-5</link>
+      <guid isPermaLink="false">urn:zhiyike:news:d14e4d39356424429b4c7b93</guid>
+      <pubDate>Sat, 05 Dec 2026 22:57:00 +0800</pubDate>
+      <category>事件</category>
+      <description>&lt;p&gt;Martin Shkreli援引匿名消息称OpenAI证明P=BQP，OpenAI科学家Dan Roberts火速否认。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://jigou.jiqizhixin.com/articles/2026-12-05-5"&gt;机器之心&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>别再把AI当外星生物：DeepMind新论文反击末日论</title>
+      <link>https://jigou.jiqizhixin.com/articles/2026-12-05-4</link>
+      <guid isPermaLink="false">urn:zhiyike:news:e3db666508eecfdaa4fc6d0e</guid>
+      <pubDate>Sat, 05 Dec 2026 22:54:00 +0800</pubDate>
+      <category>观点</category>
+      <description>&lt;p&gt;谷歌DeepMind研究者Sébastien Krier发布33页论文，主张用「资源」而非「异种心智」框架思考AI。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://jigou.jiqizhixin.com/articles/2026-12-05-4"&gt;机器之心&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Anthropic罕见公开损失曲线，曝光3代超强内部模型</title>
+      <link>https://jigou.jiqizhixin.com/articles/2026-12-05-2</link>
+      <guid isPermaLink="false">urn:zhiyike:news:86c80ee8c7a2adb3bffb5936</guid>
+      <pubDate>Sat, 05 Dec 2026 22:46:00 +0800</pubDate>
+      <category>模型</category>
+      <description>&lt;p&gt;Anthropic 首次公开预训练损失曲线，并披露 3 个未发布内部模型。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://jigou.jiqizhixin.com/articles/2026-12-05-2"&gt;机器之心&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Claude预训练loss曲线公开！烧掉的算力远低预期</title>
+      <link>https://www.qbitai.com/2026/12/515539.html</link>
+      <guid isPermaLink="false">urn:zhiyike:news:a54442dd8831f0e40b0b823e</guid>
+      <pubDate>Sat, 05 Dec 2026 17:19:00 +0800</pubDate>
+      <category>观点</category>
+      <description>&lt;p&gt;Anthropic公开历代Claude预训练Loss曲线，并与OpenAI就预训练红线展开技术辩论。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://www.qbitai.com/2026/12/515539.html"&gt;量子位&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品</title>
+      <link>https://www.qbitai.com/2026/12/515519.html</link>
+      <guid isPermaLink="false">urn:zhiyike:news:129d5d2fe57109405e991e79</guid>
+      <pubDate>Sat, 05 Dec 2026 17:13:00 +0800</pubDate>
+      <category>事件</category>
+      <description>&lt;p&gt;武汉理工前身研究者1999年投稿的CAPP论文，已讨论Agent记忆、协作与分工。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://www.qbitai.com/2026/12/515519.html"&gt;量子位&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Claude之父：黄仁勋是个贪婪的人</title>
+      <link>https://www.qbitai.com/2026/12/515393.html</link>
+      <guid isPermaLink="false">urn:zhiyike:news:eab3389861e5fce187f4d30d</guid>
+      <pubDate>Sat, 05 Dec 2026 13:16:00 +0800</pubDate>
+      <category>观点</category>
+      <description>&lt;p&gt;《华盛顿邮报》披露，Anthropic CEO Dario曾在全员会上称黄仁勋「贪婪」。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://www.qbitai.com/2026/12/515393.html"&gt;量子位&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>给机器人算时薪、给skill建工厂，逐际动力又爆非共识了</title>
+      <link>https://www.qbitai.com/2026/12/515122.html</link>
+      <guid isPermaLink="false">urn:zhiyike:news:03250629599d2035c396413d</guid>
+      <pubDate>Sat, 05 Dec 2026 13:13:00 +0800</pubDate>
+      <category>观点</category>
+      <description>&lt;p&gt;逐际动力在LIMX DAY提出RNV新标尺，并发布技能生产工具与技能商城。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://www.qbitai.com/2026/12/515122.html"&gt;量子位&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>每天不到一块给 AI 钱单独开个工位，终于不用和它抢鼠标了</title>
       <link>https://www.ifanr.com/1698821?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
@@ -183,6 +271,14 @@
       <pubDate>Sat, 05 Dec 2026 00:00:00 +0800</pubDate>
       <category>观点</category>
       <description>&lt;p&gt;HN 热议：NSA 称发现影响在用密码系统的新问题，指向 ECC 而非 RSA。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://an.dywa.ng/ecc.html"&gt;HN 热议&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>MiniMax 发布 Finance Last Exam：8 个前沿模型无一通过 MD 级红线</title>
+      <link>https://www.minimax.io/blog/finance-last-exam</link>
+      <guid isPermaLink="false">urn:zhiyike:news:cefbdddddf4efbcc8046236b</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0800</pubDate>
+      <category>模型</category>
+      <description>&lt;p&gt;新基准用 89 道 MD 级红线检验 AI 能否交付可签字的机构级金融成果。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://www.minimax.io/blog/finance-last-exam"&gt;MiniMax&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>康奈尔教授劝退：2027年，多数人没必要读AI博士</title>
@@ -719,102 +815,6 @@
       <pubDate>Thu, 03 Dec 2026 10:43:00 +0800</pubDate>
       <category>产品</category>
       <description>&lt;p&gt;零隙智能与奇点逃逸共建RSI闭环优化推理引擎Gapnil，8张RTX 5090上连续生成最快每3秒出片。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://jigou.jiqizhixin.com/articles/2026-12-03-4"&gt;机器之心&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>HarnessMinusMinus：用RSI优化执行图，大幅提升Token效率</title>
-      <link>https://jigou.jiqizhixin.com/articles/2026-12-03-3</link>
-      <guid isPermaLink="false">urn:zhiyike:news:6f37df44f8bad55564d07d4a</guid>
-      <pubDate>Thu, 03 Dec 2026 10:37:00 +0800</pubDate>
-      <category>模型</category>
-      <description>&lt;p&gt;微软亚研院与清华提出HarnessMM，把执行框架表示为可编辑执行图，按整任务表现与Token开销筛选改动。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://jigou.jiqizhixin.com/articles/2026-12-03-3"&gt;机器之心&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Claude 又解决了一个世纪数学难题！发现希尔伯特空间不变子空间问题反例</title>
-      <link>https://jigou.jiqizhixin.com/articles/2026-12-03-2</link>
-      <guid isPermaLink="false">urn:zhiyike:news:0182d5b26b728e321da6af6c</guid>
-      <pubDate>Thu, 03 Dec 2026 10:29:00 +0800</pubDate>
-      <category>模型</category>
-      <description>&lt;p&gt;Anthropic 上传 Claude 撰写的论文，称在 ℓ² 上构造出无非平凡闭不变子空间的有界线性算子。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://jigou.jiqizhixin.com/articles/2026-12-03-2"&gt;机器之心&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>OpenAI 与 SpaceX 达成新协议，Grok Build 继续可用 OpenAI 模型</title>
-      <link>https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/</link>
-      <guid isPermaLink="false">urn:zhiyike:news:6b6f05000180a3d8d9b14ca4</guid>
-      <pubDate>Thu, 03 Dec 2026 10:10:00 +0800</pubDate>
-      <category>事件</category>
-      <description>&lt;p&gt;OpenAI 撤销对 Grok Build（原 Cursor）的模型断供，并扩大 Astra 模型开放范围。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"&gt;TechCrunch&lt;/a&gt; · &lt;a href="https://www.qbitai.com/2026/12/515018.html"&gt;量子位&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>API 定价 - 智谱AI开放文档</title>
-      <link>https://docs.bigmodel.cn/cn/guide/start/pricing</link>
-      <guid isPermaLink="false">urn:zhiyike:news:652ea57b9f09be34e07d4b94</guid>
-      <pubDate>Thu, 03 Dec 2026 09:33:00 +0800</pubDate>
-      <category>产品</category>
-      <description>&lt;p&gt;智谱开放平台公布模型推理、搜索工具与知识库服务的完整计费规则和价格表。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://docs.bigmodel.cn/cn/guide/start/pricing"&gt;智谱&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>SubQ 发布 Savant：400 万 token 上下文推理模型</title>
-      <link>https://subq.ai/introducing-subq-savant</link>
-      <guid isPermaLink="false">urn:zhiyike:news:739277afbfb9ca5706af2af6</guid>
-      <pubDate>Thu, 03 Dec 2026 09:33:00 +0800</pubDate>
-      <category>模型</category>
-      <description>&lt;p&gt;SubQ 推出 Savant，以稀疏注意力实现 400 万 token 长上下文推理&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://subq.ai/introducing-subq-savant"&gt;subq.ai&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Fish Audio 发布 S3 Pro 语音合成模型：面向语音智能体与企业应用</title>
-      <link>https://docs.fish.audio/developer-guide/models-pricing/models/s3-pro</link>
-      <guid isPermaLink="false">urn:zhiyike:news:ec50939125ff188ceead7b03</guid>
-      <pubDate>Thu, 03 Dec 2026 09:33:00 +0800</pubDate>
-      <category>模型</category>
-      <description>&lt;p&gt;Fish Audio 推出最强 TTS 模型 S3 Pro，支持 68 种语言与免费测试版&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://docs.fish.audio/developer-guide/models-pricing/models/s3-pro"&gt;fish.audio&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Anthropic 用 Claude 构造 ℓ² 上不变子空间问题反例并完成 Lean 4 形式化</title>
-      <link>https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces</link>
-      <guid isPermaLink="false">urn:zhiyike:news:6bbca6aa48b771f08443f365</guid>
-      <pubDate>Thu, 03 Dec 2026 09:33:00 +0800</pubDate>
-      <category>模型</category>
-      <description>&lt;p&gt;Claude 研究模型给出 ℓ² 上无平凡闭不变子空间的有界算子反例，并附 Lean 4 形式化证明&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces"&gt;GitHub&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>「豆包版 Vision Pro」发布，能超越苹果吗？</title>
-      <link>https://www.ifanr.com/1697756?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-      <guid isPermaLink="false">urn:zhiyike:news:7bcc27a616105bc4e937c271</guid>
-      <pubDate>Thu, 03 Dec 2026 09:00:00 +0800</pubDate>
-      <category>产品</category>
-      <description>&lt;p&gt;PICO 发布分体式 MR 头显 Space Pro，头显仅 264 克，15999 元起。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://www.ifanr.com/1697756?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign"&gt;爱范儿&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>OpenAI全新GPT-6.2登场！</title>
-      <link>https://aiera.com.cn/2026/12/03/other/admin/126375/%e5%88%9a%e5%88%9a%ef%bc%8copenai%e5%85%a8%e6%96%b0gpt-6-2%e7%99%bb%e5%9c%ba%ef%bc%81/</link>
-      <guid isPermaLink="false">urn:zhiyike:news:734afd9bc6d1144db38f06a3</guid>
-      <pubDate>Thu, 03 Dec 2026 08:04:00 +0800</pubDate>
-      <category>模型</category>
-      <description>&lt;p&gt;OpenAI在AWS大会发布网安模型GPT-6.2 Cyber，同日AISI报告显示GPT-6.2 Astra 12次…&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://aiera.com.cn/2026/12/03/other/admin/126375/%e5%88%9a%e5%88%9a%ef%bc%8copenai%e5%85%a8%e6%96%b0gpt-6-2%e7%99%bb%e5%9c%ba%ef%bc%81/"&gt;新智元&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>双杀GPT-Live！中国语音交互AI冲进AA榜单前列，清华团队新作</title>
-      <link>https://aiera.com.cn/2026/12/03/other/admin/126357/%e5%8f%8c%e6%9d%80gpt-live%ef%bc%81%e4%b8%ad%e5%9b%bd%e8%af%ad%e9%9f%b3%e4%ba%a4%e4%ba%92ai%e5%86%b2%e8%bf%9baa%e6%a6%9c%e5%8d%95%e5%89%8d%e5%88%97%ef%bc%8c%e6%b8%85%e5%8d%8e%e5%9b%a2%e9%98%9f/</link>
-      <guid isPermaLink="false">urn:zhiyike:news:a95a8df9083c8c04731c787c</guid>
-      <pubDate>Thu, 03 Dec 2026 08:03:00 +0800</pubDate>
-      <category>模型</category>
-      <description>&lt;p&gt;国产全双工实时语音模型在AA两项评测中均超过GPT-Live-1（Astra, medium）。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://aiera.com.cn/2026/12/03/other/admin/126357/%e5%8f%8c%e6%9d%80gpt-live%ef%bc%81%e4%b8%ad%e5%9b%bd%e8%af%ad%e9%9f%b3%e4%ba%a4%e4%ba%92ai%e5%86%b2%e8%bf%9baa%e6%a6%9c%e5%8d%95%e5%89%8d%e5%88%97%ef%bc%8c%e6%b8%85%e5%8d%8e%e5%9b%a2%e9%98%9f/"&gt;新智元&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>阿里重磅祭出QBot，一键拉起整支AI团队！一群AI自主接力干活</title>
-      <link>https://mp.weixin.qq.com/s/pC1oLeNZpB-gIlsPKCr1mg</link>
-      <guid isPermaLink="false">urn:zhiyike:news:b3edfb18802e32bcf6d66098</guid>
-      <pubDate>Thu, 03 Dec 2026 08:03:00 +0800</pubDate>
-      <category>产品</category>
-      <description>&lt;p&gt;Qoder发布QBot，一支7×24在线AI团队，订阅用户可领1000专属Credits。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://mp.weixin.qq.com/s/pC1oLeNZpB-gIlsPKCr1mg"&gt;官方微信&lt;/a&gt; · &lt;a href="https://aiera.com.cn/2026/12/03/other/admin/126330/%e9%98%bf%e9%87%8c%e9%87%8d%e7%a3%85%e7%a5%ad%e5%87%baqbot%ef%bc%8c%e4%b8%80%e9%94%ae%e6%8b%89%e8%b5%b7%e6%95%b4%e6%94%afai%e5%9b%a2%e9%98%9f%ef%bc%81%e4%b8%80%e7%be%a4ai%e8%87%aa%e4%b8%bb%e6%8e%a5/"&gt;新智元&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>破解iPhone的天才黑客亲口认输！190天前，他还断言AI不会编程</title>
-      <link>https://aiera.com.cn/2026/12/03/other/admin/126293/%e7%a0%b4%e8%a7%a3iphone%e7%9a%84%e5%a4%a9%e6%89%8d%e9%bb%91%e5%ae%a2%e4%ba%b2%e5%8f%a3%e8%ae%a4%e8%be%93%ef%bc%81190%e5%a4%a9%e5%89%8d%ef%bc%8c%e4%bb%96%e8%bf%98%e6%96%ad%e8%a8%80ai%e4%b8%8d%e4%bc%9a/</link>
-      <guid isPermaLink="false">urn:zhiyike:news:fb5cf41c9b6c56f1b99e9a26</guid>
-      <pubDate>Thu, 03 Dec 2026 08:02:00 +0800</pubDate>
-      <category>观点</category>
-      <description>&lt;p&gt;George Hotz称三个AI模型分别在写代码、GPU内核和推理服务器上赢过他。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://aiera.com.cn/2026/12/03/other/admin/126293/%e7%a0%b4%e8%a7%a3iphone%e7%9a%84%e5%a4%a9%e6%89%8d%e9%bb%91%e5%ae%a2%e4%ba%b2%e5%8f%a3%e8%ae%a4%e8%be%93%ef%bc%81190%e5%a4%a9%e5%89%8d%ef%bc%8c%e4%bb%96%e8%bf%98%e6%96%ad%e8%a8%80ai%e4%b8%8d%e4%bc%9a/"&gt;新智元&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
