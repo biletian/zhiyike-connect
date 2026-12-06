@@ -15,7 +15,55 @@
       <width>128</width>
       <height>128</height>
     </image>
-    <lastBuildDate>Sun, 06 Dec 2026 20:18:00 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 04:46:00 +0800</lastBuildDate>
+    <item>
+      <title>苹果或为 AI 智能体打造专属 App Store</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store</link>
+      <guid isPermaLink="false">urn:zhiyike:news:1e7fe3b6da9265248e7c886d</guid>
+      <pubDate>Mon, 07 Dec 2026 03:11:00 +0800</pubDate>
+      <category>观点</category>
+      <description>&lt;p&gt;古尔曼称苹果可能把 AI 智能体打包成应用，接入 Siri 生态&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"&gt;The Verge&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Pangram CEO 承认 AI 检测器并非绝对可靠，混合文本是最大短板</title>
+      <link>https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/</link>
+      <guid isPermaLink="false">urn:zhiyike:news:a64b38b637ab089d09922962</guid>
+      <pubDate>Mon, 07 Dec 2026 00:32:00 +0800</pubDate>
+      <category>观点</category>
+      <description>&lt;p&gt;Pangram CEO 回应质疑，承认检测工具会出错，混合文本准确率待提升。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>YouTube 将 AI 生成音乐移出订阅分成，并上线歌声仿冒检测工具</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music</link>
+      <guid isPermaLink="false">urn:zhiyike:news:6a927f62ea35557dac166646</guid>
+      <pubDate>Mon, 07 Dec 2026 00:21:00 +0800</pubDate>
+      <category>产品</category>
+      <description>&lt;p&gt;YouTube 不再为完全由 AI 生成的音乐支付订阅分成，同时新增歌声相似度检测。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"&gt;The Verge&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>删掉Linux和CUDA！纯汇编让RTX 3090「裸机」跑起35B大模型</title>
+      <link>https://jigou.jiqizhixin.com/articles/2026-12-06-9</link>
+      <guid isPermaLink="false">urn:zhiyike:news:23046c7898ad09b99b650e83</guid>
+      <pubDate>Sun, 06 Dec 2026 22:29:00 +0800</pubDate>
+      <category>事件</category>
+      <description>&lt;p&gt;开发者用纯x86-64汇编与SASS手写推理引擎，从UEFI直接启动RTX 3090跑35B MoE模型。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://jigou.jiqizhixin.com/articles/2026-12-06-9"&gt;机器之心&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>全栈国产、模型开源、训练直播，一家央企的大模型新玩法</title>
+      <link>https://jigou.jiqizhixin.com/articles/2026-12-06-8</link>
+      <guid isPermaLink="false">urn:zhiyike:news:01078893783caae8631fc2f6</guid>
+      <pubDate>Sun, 06 Dec 2026 22:25:00 +0800</pubDate>
+      <category>模型</category>
+      <description>&lt;p&gt;中国电信发布星辰大模型 4.1，用 8192 张华为昇腾 910C 训练并开源权重。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://jigou.jiqizhixin.com/articles/2026-12-06-8"&gt;机器之心&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>GPT-6 Astra挑战3D视觉最强方法！16项测试赢下15项</title>
+      <link>https://jigou.jiqizhixin.com/articles/2026-12-06-7</link>
+      <guid isPermaLink="false">urn:zhiyike:news:69e7d3d28211a511cc5f8116</guid>
+      <pubDate>Sun, 06 Dec 2026 22:21:00 +0800</pubDate>
+      <category>模型</category>
+      <description>&lt;p&gt;英伟达联合高校提出 Agentic Geometric Perception，让 AI 现场写程序组织视觉模型&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://jigou.jiqizhixin.com/articles/2026-12-06-7"&gt;机器之心&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>数据留得住、推理跟得上，岚明科技用模型矩阵打通企业智能</title>
       <link>https://jigou.jiqizhixin.com/articles/2026-12-06-5</link>
@@ -767,54 +815,6 @@
       <pubDate>Fri, 04 Dec 2026 06:45:00 +0800</pubDate>
       <category>事件</category>
       <description>&lt;p&gt;Q3全球人形机器人出货超1.6万台，服务与导览场景贡献主要增量，智元以28.8%份额居首。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://www.ithome.com/1/036/682.htm"&gt;IT之家&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Vibe-coding 平台转向广告变现，垃圾站点风险浮现</title>
-      <link>https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/</link>
-      <guid isPermaLink="false">urn:zhiyike:news:34eb88806f8d5ec9761501e5</guid>
-      <pubDate>Fri, 04 Dec 2026 06:22:00 +0800</pubDate>
-      <category>产品</category>
-      <description>&lt;p&gt;Emergent 推出 AI 智能体自动投放优化 Google Ads，Replit 此前已跟进&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>ArtexPot：七个蜜罐反向入侵AI渗透智能体</title>
-      <link>https://github.com/NebuSec/ArtexPot</link>
-      <guid isPermaLink="false">urn:zhiyike:news:31a8463833436d3d2ae3b419</guid>
-      <pubDate>Fri, 04 Dec 2026 05:20:00 +0800</pubDate>
-      <category>事件</category>
-      <description>&lt;p&gt;NebuSec开源七个蜜罐，让自主AI渗透代理在攻击时反被植入内存马。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://github.com/NebuSec/ArtexPot"&gt;GitHub&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Redmond 警方秘密部署 AXON FUSUS AI 大规模监控，115 台摄像头接入</title>
-      <link>https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/</link>
-      <guid isPermaLink="false">urn:zhiyike:news:32b4d8ef95ccddb26985d4a6</guid>
-      <pubDate>Fri, 04 Dec 2026 04:58:00 +0800</pubDate>
-      <category>事件</category>
-      <description>&lt;p&gt;华盛顿州 Redmond 警方未公开告知公众，秘密启用 AI 实时监控中心&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/"&gt;HN 热议&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>单张 RTX 4090 跑 748B DeepSeek-V4.1-Flash 实测</title>
-      <link>https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090</link>
-      <guid isPermaLink="false">urn:zhiyike:news:95298d8d84a17a8d78148b4a</guid>
-      <pubDate>Fri, 04 Dec 2026 04:30:00 +0800</pubDate>
-      <category>模型</category>
-      <description>&lt;p&gt;未量化 748B 模型在单张 4090 上生成动画 SVG，解码 78.76 tok/s&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090"&gt;HN 热议&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>OpenAI 因数据中心气候污染在联合国人权理事会遭投诉</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate</link>
-      <guid isPermaLink="false">urn:zhiyike:news:a0e0a2c968438356403d596a</guid>
-      <pubDate>Fri, 04 Dec 2026 04:22:00 +0800</pubDate>
-      <category>事件</category>
-      <description>&lt;p&gt;ClientEarth 与 Leitmotiv 向联合国投诉 OpenAI 的气候人权影响&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"&gt;The Verge&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Figma Design 插件上线 ChatGPT，可在对话内协作编辑画布</title>
-      <link>https://help.figma.com/hc/en-us/articles/45488977986455-Figma-Design-in-ChatGPT</link>
-      <guid isPermaLink="false">urn:zhiyike:news:61ed597e54b3ba26b6a51c6c</guid>
-      <pubDate>Fri, 04 Dec 2026 04:16:00 +0800</pubDate>
-      <category>产品</category>
-      <description>&lt;p&gt;Figma 更新插件，让用户在 ChatGPT 内直接打开并协作编辑 Figma 设计文件。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://help.figma.com/hc/en-us/articles/45488977986455-Figma-Design-in-ChatGPT"&gt;Figma&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
