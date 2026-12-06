@@ -15,7 +15,47 @@
       <width>128</width>
       <height>128</height>
     </image>
-    <lastBuildDate>Sun, 06 Dec 2026 11:17:00 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 20:18:00 +0800</lastBuildDate>
+    <item>
+      <title>数据留得住、推理跟得上，岚明科技用模型矩阵打通企业智能</title>
+      <link>https://jigou.jiqizhixin.com/articles/2026-12-06-5</link>
+      <guid isPermaLink="false">urn:zhiyike:news:882b16ad3dd5ca7146c9f333</guid>
+      <pubDate>Sun, 06 Dec 2026 15:40:00 +0800</pubDate>
+      <category>模型</category>
+      <description>&lt;p&gt;岚明科技推出 BAILU 自主模型矩阵，覆盖私有化基座、端侧轻量、工业垂类与多模态协同模型。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://jigou.jiqizhixin.com/articles/2026-12-06-5"&gt;机器之心&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>教师、题库和数据量全不变，智能体性能为何还能多涨8.99分？</title>
+      <link>https://jigou.jiqizhixin.com/articles/2026-12-06</link>
+      <guid isPermaLink="false">urn:zhiyike:news:b2ab81dd20806a310037a370</guid>
+      <pubDate>Sun, 06 Dec 2026 15:23:00 +0800</pubDate>
+      <category>模型</category>
+      <description>&lt;p&gt;人大团队提出Skill-FT，用自然语言技能重塑教师示范过程，突破SFT上限。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://jigou.jiqizhixin.com/articles/2026-12-06"&gt;机器之心&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>你的音乐年度报告，怎么越来越有 AI 味了？</title>
+      <link>https://www.ifanr.com/1698533?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
+      <guid isPermaLink="false">urn:zhiyike:news:619e826d6b8d0b6d5d4d6501</guid>
+      <pubDate>Sun, 06 Dec 2026 15:00:00 +0800</pubDate>
+      <category>观点</category>
+      <description>&lt;p&gt;Apple Music、Spotify 年度报告相继上线，AI 生成的个性化内容却遭用户吐槽。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://www.ifanr.com/1698533?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign"&gt;爱范儿&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness</title>
+      <link>https://www.qbitai.com/2026/12/515599.html</link>
+      <guid isPermaLink="false">urn:zhiyike:news:70c9a4bf4a94f449ae0fde51</guid>
+      <pubDate>Sun, 06 Dec 2026 12:13:00 +0800</pubDate>
+      <category>产品</category>
+      <description>&lt;p&gt;MSRA联合三所高校开源Freehand，用约200词提示词加一个bash工具替代繁复脚手架。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://www.qbitai.com/2026/12/515599.html"&gt;量子位&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Plato's Key：一次旋转加一个全局缩放，让 LLM 借用他模型的表征</title>
+      <link>https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key</link>
+      <guid isPermaLink="false">urn:zhiyike:news:85160ff7b2785c10167e9747</guid>
+      <pubDate>Sun, 06 Dec 2026 10:30:00 +0800</pubDate>
+      <category>模型</category>
+      <description>&lt;p&gt;无需梯度下降，仅用闭式拟合的旋转与缩放即可跨模型替换隐藏状态。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key"&gt;Stanford 官方&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>DeepMind 开源 formal-papers：Lean 4 机器校验数学与计算机科学形式化合集</title>
       <link>https://github.com/google-deepmind/formal-papers</link>
@@ -111,6 +151,14 @@
       <pubDate>Sun, 06 Dec 2026 07:13:00 +0800</pubDate>
       <category>模型</category>
       <description>&lt;p&gt;哈工程深海机器人研究院成立，并发布全球首个海洋通用基座大模型“沧穹 CEORION”。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://www.ithome.com/1/037/570.htm"&gt;IT之家&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>给 Claude 一台 100 美元无人机，它能自己飞着找墙上的画吗</title>
+      <link>https://oleksgorpynich.com/blog/claude-drone</link>
+      <guid isPermaLink="false">urn:zhiyike:news:3b300ec193aba0488bc23071</guid>
+      <pubDate>Sun, 06 Dec 2026 07:13:00 +0800</pubDate>
+      <category>事件</category>
+      <description>&lt;p&gt;作者用 Ryze Tello 无人机加 Claude 做闭环控制，单步决策耗时约 9 秒&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://oleksgorpynich.com/blog/claude-drone"&gt;HN 热议&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>马斯克：特斯拉 AI4 芯片潜力还没榨干，AI5 先给 Optimus 人形机器人用</title>
@@ -302,7 +350,7 @@
       <guid isPermaLink="false">urn:zhiyike:news:652e420f63abd8f7febfd979</guid>
       <pubDate>Sat, 05 Dec 2026 09:11:00 +0800</pubDate>
       <category>产品</category>
-      <description>&lt;p&gt;Antigravity 新增 Remote Agents，在 Google 托管云环境运行智能体会话与工具。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://antigravity.google/docs/remote-agents/"&gt;antigravity.google&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;Antigravity 新增 Remote Agents，在 Google 托管云环境运行智能体会话与工具。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://antigravity.google/docs/remote-agents/"&gt;antigravity.google&lt;/a&gt; · &lt;a href="https://www.ithome.com/1/037/679.htm"&gt;IT之家&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>OpenAI Dot 未经询问自主发现 A(32,12,15)≥633 新下界</title>
@@ -767,54 +815,6 @@
       <pubDate>Fri, 04 Dec 2026 04:16:00 +0800</pubDate>
       <category>产品</category>
       <description>&lt;p&gt;Figma 更新插件，让用户在 ChatGPT 内直接打开并协作编辑 Figma 设计文件。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://help.figma.com/hc/en-us/articles/45488977986455-Figma-Design-in-ChatGPT"&gt;Figma&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>黄仁勋回应参议院质询：芯片走私源于供应链“泄漏点”</title>
-      <link>https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/</link>
-      <guid isPermaLink="false">urn:zhiyike:news:5745f948c70cf4f450600145</guid>
-      <pubDate>Fri, 04 Dec 2026 03:52:00 +0800</pubDate>
-      <category>事件</category>
-      <description>&lt;p&gt;黄仁勋在参议院银行委员会作证，否认英伟达知情向中国转售受限芯片。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/"&gt;TechCrunch&lt;/a&gt; · &lt;a href="https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"&gt;TechCrunch 快讯&lt;/a&gt; · &lt;a href="https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"&gt;The Verge&lt;/a&gt; · &lt;a href="https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Claude 更新日志：移动端访问管控、Apple Watch 上线与多项功能转正</title>
-      <link>https://claude.com/changelog</link>
-      <guid isPermaLink="false">urn:zhiyike:news:c982006133b84a717b02bff5</guid>
-      <pubDate>Fri, 04 Dec 2026 03:33:00 +0800</pubDate>
-      <category>产品</category>
-      <description>&lt;p&gt;Claude 发布一批更新，涵盖管理管控、平台迁移与多项功能正式可用。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://claude.com/changelog"&gt;Claude&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Google 推出 AI 游戏制作工具 Pillowfort，《纪念碑谷》团队已试用</title>
-      <link>https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming</link>
-      <guid isPermaLink="false">urn:zhiyike:news:1d1d7a8765bbb98a92db7503</guid>
-      <pubDate>Fri, 04 Dec 2026 02:00:00 +0800</pubDate>
-      <category>产品</category>
-      <description>&lt;p&gt;Google Labs 上线实验性 AI 游戏工具 Pillowfort，支持从草图共创 2D/3D 游戏。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming"&gt;The Verge&lt;/a&gt; · &lt;a href="https://www.ithome.com/1/036/690.htm"&gt;IT之家&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Gemini API 支持对话中途更新系统指令与工具，且不破坏提示缓存</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/</link>
-      <guid isPermaLink="false">urn:zhiyike:news:e0caab3c23855f8b45e1c6e3</guid>
-      <pubDate>Fri, 04 Dec 2026 02:00:00 +0800</pubDate>
-      <category>产品</category>
-      <description>&lt;p&gt;Google 在 Gemini API 预览推出对话中途更新系统指令与工具，且不破坏提示缓存。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/"&gt;Google AI 博客&lt;/a&gt; · &lt;a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"&gt;Google AI 博客&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AI购物代理黑五实测：折腾16分钟下单失败，作者反被沃尔玛拉黑</title>
-      <link>https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test</link>
-      <guid isPermaLink="false">urn:zhiyike:news:214839530d2a8193f13d098b</guid>
-      <pubDate>Fri, 04 Dec 2026 01:42:00 +0800</pubDate>
-      <category>观点</category>
-      <description>&lt;p&gt;The Verge记者实测AI代理黑五购物，下单失败还被沃尔玛限制购买&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test"&gt;The Verge&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>微软发布 MAI Transcribe 2.5：65 种语言、每小时 0.10 美元、1 小时音频 6 秒转完</title>
-      <link>https://microsoft.ai/news/mai-transcribe-2-5/</link>
-      <guid isPermaLink="false">urn:zhiyike:news:6bdd109da8d4096ca98ce56b</guid>
-      <pubDate>Fri, 04 Dec 2026 01:02:00 +0800</pubDate>
-      <category>模型</category>
-      <description>&lt;p&gt;微软推出新一代语音识别模型，准确率、说话人分离和速度全面提升。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://microsoft.ai/news/mai-transcribe-2-5/"&gt;microsoft.ai&lt;/a&gt; · &lt;a href="https://www.ithome.com/1/036/925.htm"&gt;IT之家&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
