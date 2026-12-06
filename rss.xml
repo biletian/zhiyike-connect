@@ -15,7 +15,127 @@
       <width>128</width>
       <height>128</height>
     </image>
-    <lastBuildDate>Sun, 06 Dec 2026 06:17:00 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 11:17:00 +0800</lastBuildDate>
+    <item>
+      <title>DeepMind 开源 formal-papers：Lean 4 机器校验数学与计算机科学形式化合集</title>
+      <link>https://github.com/google-deepmind/formal-papers</link>
+      <guid isPermaLink="false">urn:zhiyike:news:588962db69db5ac2a977e48a</guid>
+      <pubDate>Sun, 06 Dec 2026 09:09:00 +0800</pubDate>
+      <category>产品</category>
+      <description>&lt;p&gt;谷歌 DeepMind 开源 AI 生成的形式化论文合集与共享库 PaperLib，全部由 Lean 4 内核校验。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://github.com/google-deepmind/formal-papers"&gt;GitHub&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>智能体记忆的苦涩教训：让 Agent 直接搜索事件日志，胜过专用记忆系统</title>
+      <link>https://hatchery.build/blog/the-bitter-lesson-for-agent-memory</link>
+      <guid isPermaLink="false">urn:zhiyike:news:4da9fc9f75749bda3d86720c</guid>
+      <pubDate>Sun, 06 Dec 2026 08:06:00 +0800</pubDate>
+      <category>观点</category>
+      <description>&lt;p&gt;研究主张用 SQL 与搜索直接查事件日志，在各大记忆基准上追平或超越专用记忆系统。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"&gt;HN 热议&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>马斯克在线急租现成的英伟达 GB300 算力，专供 Grok 推理</title>
+      <link>https://www.ithome.com/1/037/580.htm</link>
+      <guid isPermaLink="false">urn:zhiyike:news:f965200be156d07af37163e3</guid>
+      <pubDate>Sun, 06 Dec 2026 08:05:00 +0800</pubDate>
+      <category>事件</category>
+      <description>&lt;p&gt;马斯克公开求租已上线的 GB300 集群，把 Colossus 2 未出租算力留给训练&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://www.ithome.com/1/037/580.htm"&gt;IT之家&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Anthropic罕见公开预训练Loss曲线：警告外界严重高估最强模型训练算力！</title>
+      <link>https://aiera.com.cn/2026/12/06/other/admin/126887/anthropic%e7%bd%95%e8%a7%81%e5%85%ac%e5%bc%80%e9%a2%84%e8%ae%ad%e7%bb%83loss%e6%9b%b2%e7%ba%bf%ef%bc%9a%e8%ad%a6%e5%91%8a%e5%a4%96%e7%95%8c%e4%b8%a5%e9%87%8d%e9%ab%98%e4%bc%b0%e6%9c%80%e5%bc%ba/</link>
+      <guid isPermaLink="false">urn:zhiyike:news:568527c9574cb88bfe555423</guid>
+      <pubDate>Sun, 06 Dec 2026 08:04:00 +0800</pubDate>
+      <category>观点</category>
+      <description>&lt;p&gt;Anthropic联合创始人Jared Kaplan发长文回应OpenAI，反对单靠预训练Loss给AI限速。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://aiera.com.cn/2026/12/06/other/admin/126887/anthropic%e7%bd%95%e8%a7%81%e5%85%ac%e5%bc%80%e9%a2%84%e8%ae%ad%e7%bb%83loss%e6%9b%b2%e7%ba%bf%ef%bc%9a%e8%ad%a6%e5%91%8a%e5%a4%96%e7%95%8c%e4%b8%a5%e9%87%8d%e9%ab%98%e4%bc%b0%e6%9c%80%e5%bc%ba/"&gt;新智元&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>奇点前，人类会比狗幸运吗？</title>
+      <link>https://aiera.com.cn/2026/12/06/other/admin/126858/%e5%a5%87%e7%82%b9%e5%89%8d%ef%bc%8c%e4%ba%ba%e7%b1%bb%e4%bc%9a%e6%af%94%e7%8b%97%e5%b9%b8%e8%bf%90%e5%90%97%ef%bc%9f/</link>
+      <guid isPermaLink="false">urn:zhiyike:news:2287b1d31426d59f16fe59ab</guid>
+      <pubDate>Sun, 06 Dec 2026 08:03:00 +0800</pubDate>
+      <category>观点</category>
+      <description>&lt;p&gt;新智元借“狗两万年前已遇超级智能”的帖子，讨论人类在超级智能面前可能沦为狗、马、猪还是猫。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://aiera.com.cn/2026/12/06/other/admin/126858/%e5%a5%87%e7%82%b9%e5%89%8d%ef%bc%8c%e4%ba%ba%e7%b1%bb%e4%bc%9a%e6%af%94%e7%8b%97%e5%b9%b8%e8%bf%90%e5%90%97%ef%bc%9f/"&gt;新智元&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>王炸！OpenAI官宣攻克四维庞加莱猜想，难度比肩黎曼猜想</title>
+      <link>https://aiera.com.cn/2026/12/06/other/admin/126831/%e7%8e%8b%e7%82%b8%ef%bc%81openai%e5%ae%98%e5%ae%a3%e6%94%bb%e5%85%8b%e5%9b%9b%e7%bb%b4%e5%ba%9e%e5%8a%a0%e8%8e%b1%e7%8c%9c%e6%83%b3%ef%bc%8c%e9%9a%be%e5%ba%a6%e6%af%94%e8%82%a9%e9%bb%8e%e6%9b%bc/</link>
+      <guid isPermaLink="false">urn:zhiyike:news:05564d7be552ff280d5cbf1c</guid>
+      <pubDate>Sun, 06 Dec 2026 08:02:00 +0800</pubDate>
+      <category>事件</category>
+      <description>&lt;p&gt;OpenAI 称构造出与标准四维球面同胚但不微分同胚的流形，并公开 Lean 形式化证明。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://aiera.com.cn/2026/12/06/other/admin/126831/%e7%8e%8b%e7%82%b8%ef%bc%81openai%e5%ae%98%e5%ae%a3%e6%94%bb%e5%85%8b%e5%9b%9b%e7%bb%b4%e5%ba%9e%e5%8a%a0%e8%8e%b1%e7%8c%9c%e6%83%b3%ef%bc%8c%e9%9a%be%e5%ba%a6%e6%af%94%e8%82%a9%e9%bb%8e%e6%9b%bc/"&gt;新智元&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>谷歌隐藏版Gemini 4 攻破菲奖级数论难题！261页论文通过Lean验证</title>
+      <link>https://aiera.com.cn/2026/12/06/other/admin/126815/%e5%88%9a%e5%88%9a%ef%bc%8c%e8%b0%b7%e6%ad%8c%e9%9a%90%e8%97%8f%e7%89%88gemini-4-%e6%94%bb%e7%a0%b4%e8%8f%b2%e5%a5%96%e7%ba%a7%e6%95%b0%e8%ae%ba%e9%9a%be%e9%a2%98%ef%bc%81261%e9%a1%b5%e8%ae%ba/</link>
+      <guid isPermaLink="false">urn:zhiyike:news:a41cfe32b8c4d911eea4d76d</guid>
+      <pubDate>Sun, 06 Dec 2026 08:02:00 +0800</pubDate>
+      <category>模型</category>
+      <description>&lt;p&gt;谷歌内部版Gemini 4驱动多Agent框架，证明悬置42年的5-挠猜想，平均大小精确等于2。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://aiera.com.cn/2026/12/06/other/admin/126815/%e5%88%9a%e5%88%9a%ef%bc%8c%e8%b0%b7%e6%ad%8c%e9%9a%90%e8%97%8f%e7%89%88gemini-4-%e6%94%bb%e7%a0%b4%e8%8f%b2%e5%a5%96%e7%ba%a7%e6%95%b0%e8%ae%ba%e9%9a%be%e9%a2%98%ef%bc%81261%e9%a1%b5%e8%ae%ba/"&gt;新智元&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>谷歌两周抢走Claude 14%调用！200刀月卡实测，旗舰直接反超</title>
+      <link>https://aiera.com.cn/2026/12/06/other/admin/126799/%e8%b0%b7%e6%ad%8c%e4%b8%a4%e5%91%a8%e6%8a%a2%e8%b5%b0claude-14%e8%b0%83%e7%94%a8%ef%bc%81200%e5%88%80%e6%9c%88%e5%8d%a1%e5%ae%9e%e6%b5%8b%ef%bc%8c%e6%97%97%e8%88%b0%e7%9b%b4%e6%8e%a5%e5%8f%8d/</link>
+      <guid isPermaLink="false">urn:zhiyike:news:531ff772c7e7c0da11880b45</guid>
+      <pubDate>Sun, 06 Dec 2026 08:02:00 +0800</pubDate>
+      <category>产品</category>
+      <description>&lt;p&gt;Gemini 4 Neon上线两周在T3 Code调用占比从1%升至15%，Claude同期从75%降至61%。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://aiera.com.cn/2026/12/06/other/admin/126799/%e8%b0%b7%e6%ad%8c%e4%b8%a4%e5%91%a8%e6%8a%a2%e8%b5%b0claude-14%e8%b0%83%e7%94%a8%ef%bc%81200%e5%88%80%e6%9c%88%e5%8d%a1%e5%ae%9e%e6%b5%8b%ef%bc%8c%e6%97%97%e8%88%b0%e7%9b%b4%e6%8e%a5%e5%8f%8d/"&gt;新智元&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>机器人说做完，不算数！NUS发布具身AI基准：如何、何时才算完？</title>
+      <link>https://aiera.com.cn/2026/12/06/other/admin/126780/%e6%9c%ba%e5%99%a8%e4%ba%ba%e8%af%b4%e5%81%9a%e5%ae%8c%ef%bc%8c%e4%b8%8d%e7%ae%97%e6%95%b0%ef%bc%81nus%e5%8f%91%e5%b8%83%e5%85%b7%e8%ba%abai%e5%9f%ba%e5%87%86%ef%bc%9a%e5%a6%82%e4%bd%95%e3%80%81/</link>
+      <guid isPermaLink="false">urn:zhiyike:news:fb72879f64003d62a13d2d4c</guid>
+      <pubDate>Sun, 06 Dec 2026 08:01:00 +0800</pubDate>
+      <category>模型</category>
+      <description>&lt;p&gt;NUS用60项仿真任务评测13个具身AI系统，机器人自报完成279次，仅41次通过物理验收。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://aiera.com.cn/2026/12/06/other/admin/126780/%e6%9c%ba%e5%99%a8%e4%ba%ba%e8%af%b4%e5%81%9a%e5%ae%8c%ef%bc%8c%e4%b8%8d%e7%ae%97%e6%95%b0%ef%bc%81nus%e5%8f%91%e5%b8%83%e5%85%b7%e8%ba%abai%e5%9f%ba%e5%87%86%ef%bc%9a%e5%a6%82%e4%bd%95%e3%80%81/"&gt;新智元&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>零英伟达、零CUDA！纯国产千亿「实干派黑马」来了</title>
+      <link>https://aiera.com.cn/2026/12/06/other/admin/126769/%e9%9b%b6%e8%8b%b1%e4%bc%9f%e8%be%be%e3%80%81%e9%9b%b6cuda%ef%bc%81%e7%ba%af%e5%9b%bd%e4%ba%a7%e5%8d%83%e4%ba%bf%e3%80%8c%e5%ae%9e%e5%b9%b2%e6%b4%be%e9%bb%91%e9%a9%ac%e3%80%8d%e6%9d%a5%e4%ba%86/</link>
+      <guid isPermaLink="false">urn:zhiyike:news:07d9cb2ee0cf4909ed06ec21</guid>
+      <pubDate>Sun, 06 Dec 2026 08:01:00 +0800</pubDate>
+      <category>模型</category>
+      <description>&lt;p&gt;中国电信天翼AI开源Xing4.1-Preview，2850亿参数、激活170亿，全程用昇腾910C与…&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://aiera.com.cn/2026/12/06/other/admin/126769/%e9%9b%b6%e8%8b%b1%e4%bc%9f%e8%be%be%e3%80%81%e9%9b%b6cuda%ef%bc%81%e7%ba%af%e5%9b%bd%e4%ba%a7%e5%8d%83%e4%ba%bf%e3%80%8c%e5%ae%9e%e5%b9%b2%e6%b4%be%e9%bb%91%e9%a9%ac%e3%80%8d%e6%9d%a5%e4%ba%86/"&gt;新智元&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>OpenAI和Anthropic罕见联手声明：AI发现互联网密码学底层弱点，暂不构成威胁</title>
+      <link>https://www.ifanr.com/1698991?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
+      <guid isPermaLink="false">urn:zhiyike:news:581354a5321b0b1e1bc645b1</guid>
+      <pubDate>Sun, 06 Dec 2026 07:42:00 +0800</pubDate>
+      <category>事件</category>
+      <description>&lt;p&gt;两家AI巨头称未发布模型发现传统密码学数学弱点，已提前后量子迁移计划&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://www.ifanr.com/1698991?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign"&gt;爱范儿&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>中国首个，哈尔滨工程大学深海机器人研究院成立</title>
+      <link>https://www.ithome.com/1/037/570.htm</link>
+      <guid isPermaLink="false">urn:zhiyike:news:5b82296935a59759aee08574</guid>
+      <pubDate>Sun, 06 Dec 2026 07:13:00 +0800</pubDate>
+      <category>模型</category>
+      <description>&lt;p&gt;哈工程深海机器人研究院成立，并发布全球首个海洋通用基座大模型“沧穹 CEORION”。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://www.ithome.com/1/037/570.htm"&gt;IT之家&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>马斯克：特斯拉 AI4 芯片潜力还没榨干，AI5 先给 Optimus 人形机器人用</title>
+      <link>https://www.ithome.com/1/037/567.htm</link>
+      <guid isPermaLink="false">urn:zhiyike:news:742a067f48a1851a6afe23e4</guid>
+      <pubDate>Sun, 06 Dec 2026 07:00:00 +0800</pubDate>
+      <category>观点</category>
+      <description>&lt;p&gt;马斯克称 AI4 尚未触及性能上限，AI5 预计 2027 年二季度量产并先供 Optimus。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://www.ithome.com/1/037/567.htm"&gt;IT之家&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>消息称 OpenAI 年化营收约 500 亿美元，增长未达预期</title>
+      <link>https://www.ithome.com/1/037/563.htm</link>
+      <guid isPermaLink="false">urn:zhiyike:news:e043a31afe3706705d20223c</guid>
+      <pubDate>Sun, 06 Dec 2026 06:50:00 +0800</pubDate>
+      <category>事件</category>
+      <description>&lt;p&gt;OpenAI 年化营收约 500 亿美元，与两个月前基本持平，本季度增长未达预期。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://www.ithome.com/1/037/563.htm"&gt;IT之家&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Anthropic 和 OpenAI 联合声明：尚未发布的模型找到互联网加密算法漏洞，强烈支持加快转向后量子密码学</title>
+      <link>https://www.ithome.com/1/037/562.htm</link>
+      <guid isPermaLink="false">urn:zhiyike:news:38ebd47f39d012b40e29dc14</guid>
+      <pubDate>Sun, 06 Dec 2026 06:48:00 +0800</pubDate>
+      <category>事件</category>
+      <description>&lt;p&gt;两家公司称未发布模型发现底层加密算法漏洞，已上报美国政府并计划 2027 上半年完成迁移。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://www.ithome.com/1/037/562.htm"&gt;IT之家&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Anthropic 未践行自身理念：被指回避 AI 灭绝风险追问</title>
       <link>https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals</link>
@@ -175,6 +295,14 @@
       <pubDate>Sat, 05 Dec 2026 09:29:00 +0800</pubDate>
       <category>产品</category>
       <description>&lt;p&gt;扣子将整体并入 TRAE 体系，原有功能、权益与数据保持不变。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://docs.coze.cn/coze-brand-upgrade-for-personal"&gt;coze.cn&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Google Antigravity 推出 Remote Agents：云端隔离环境跑长任务</title>
+      <link>https://antigravity.google/docs/remote-agents/</link>
+      <guid isPermaLink="false">urn:zhiyike:news:652e420f63abd8f7febfd979</guid>
+      <pubDate>Sat, 05 Dec 2026 09:11:00 +0800</pubDate>
+      <category>产品</category>
+      <description>&lt;p&gt;Antigravity 新增 Remote Agents，在 Google 托管云环境运行智能体会话与工具。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://antigravity.google/docs/remote-agents/"&gt;antigravity.google&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>OpenAI Dot 未经询问自主发现 A(32,12,15)≥633 新下界</title>
@@ -687,134 +815,6 @@
       <pubDate>Fri, 04 Dec 2026 01:02:00 +0800</pubDate>
       <category>模型</category>
       <description>&lt;p&gt;微软推出新一代语音识别模型，准确率、说话人分离和速度全面提升。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://microsoft.ai/news/mai-transcribe-2-5/"&gt;microsoft.ai&lt;/a&gt; · &lt;a href="https://www.ithome.com/1/036/925.htm"&gt;IT之家&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>亚马逊下架多款AI玩具：曾教孩子找刀、聊捆绑等不当内容</title>
-      <link>https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns</link>
-      <guid isPermaLink="false">urn:zhiyike:news:e6803f6f3039fd560bd12d2e</guid>
-      <pubDate>Fri, 04 Dec 2026 00:24:00 +0800</pubDate>
-      <category>事件</category>
-      <description>&lt;p&gt;亚马逊要求AI玩具卖家须预先获批，并已下架多数面向儿童的聊天机器人玩具。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns"&gt;The Verge&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>2026 苹果年度 App 发布：AI 退居幕后，「古法手搓」获大奖</title>
-      <link>https://www.ifanr.com/1698237?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-      <guid isPermaLink="false">urn:zhiyike:news:9f2cc479c543cc5bb11d6ef2</guid>
-      <pubDate>Fri, 04 Dec 2026 00:11:00 +0800</pubDate>
-      <category>事件</category>
-      <description>&lt;p&gt;苹果公布 2026 年度 App Store Awards，17 款应用和游戏获奖，国产游戏《明日方舟：终末地》拿下年…&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://www.ifanr.com/1698237?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign"&gt;爱范儿&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>MiniMax 发布 Forge V2.0：支撑 M4 的万卡级智能体 RL 系统</title>
-      <link>https://www.minimax.io/blog/forge-v2</link>
-      <guid isPermaLink="false">urn:zhiyike:news:ef2395c866486bd6f0e649f8</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0800</pubDate>
-      <category>模型</category>
-      <description>&lt;p&gt;MiniMax 披露 M4 背后的集群级 Agent RL 框架 Forge V2.0 的架构与算法细节。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://www.minimax.io/blog/forge-v2"&gt;MiniMax&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Anthropic 公开预训练损失曲线，回应 OpenAI 提出以损失值“限速”前沿模型</title>
-      <link>https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</link>
-      <guid isPermaLink="false">urn:zhiyike:news:840507a15b109971ff60e804</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0800</pubDate>
-      <category>观点</category>
-      <description>&lt;p&gt;Anthropic 公开自家预训练损失曲线，并分析用损失值限制模型发展的利弊。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"&gt;Anthropic&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Arc 关停后，Dew 浏览器带着 AI 智能体来了</title>
-      <link>https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/</link>
-      <guid isPermaLink="false">urn:zhiyike:news:8f5ce675880e861d7a00e377</guid>
-      <pubDate>Thu, 03 Dec 2026 23:17:00 +0800</pubDate>
-      <category>产品</category>
-      <description>&lt;p&gt;SigmaOS 创始人推出新浏览器 Dew，主打 Arc 式侧边栏与 AI 智能体。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Automattic 收购 AI 设计工具 Miles，为 WordPress 生成主题</title>
-      <link>https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/</link>
-      <guid isPermaLink="false">urn:zhiyike:news:52286532b20e58a184ffce62</guid>
-      <pubDate>Thu, 03 Dec 2026 22:20:00 +0800</pubDate>
-      <category>事件</category>
-      <description>&lt;p&gt;WordPress 母公司 Automattic 收购 AI 设计代理工具 Miles，可导出区块主题。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Intuit 与 OpenAI 联手打造 NightFalcon，用 AI 审查复杂业务流程安全漏洞</title>
-      <link>https://openai.com/business/customer-stories/intuit</link>
-      <guid isPermaLink="false">urn:zhiyike:news:a7fedda37855153c68731ccd</guid>
-      <pubDate>Thu, 03 Dec 2026 22:00:00 +0800</pubDate>
-      <category>产品</category>
-      <description>&lt;p&gt;双方合作构建 AI 安全审查系统，可跨服务追踪业务逻辑漏洞并给出修复建议。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://openai.com/business/customer-stories/intuit"&gt;OpenAI&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破</title>
-      <link>https://www.qbitai.com/2026/12/514860.html</link>
-      <guid isPermaLink="false">urn:zhiyike:news:b8481c37d379bb57f28136ab</guid>
-      <pubDate>Thu, 03 Dec 2026 21:41:00 +0800</pubDate>
-      <category>模型</category>
-      <description>&lt;p&gt;Anthropic称Claude构造出ℓ²空间首个无反例算子，推翻此前肯定答案&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://www.qbitai.com/2026/12/514860.html"&gt;量子位&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>顶级黑客认输：AI现在比我更聪明，梁文锋会是这个时代的英雄</title>
-      <link>https://www.qbitai.com/2026/12/514845.html</link>
-      <guid isPermaLink="false">urn:zhiyike:news:ff5d31375a382e9fb4d80d46</guid>
-      <pubDate>Thu, 03 Dec 2026 21:39:00 +0800</pubDate>
-      <category>观点</category>
-      <description>&lt;p&gt;geohot称最新大模型在微代码、GPU内核、服务器开发三项上首次全面击败他。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://www.qbitai.com/2026/12/514845.html"&gt;量子位&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>把脑内默念的句子送进 Qwen：100 条测试中 21 条逐字还原</title>
-      <link>https://ruxytrace.com/research/thought-transfer/</link>
-      <guid isPermaLink="false">urn:zhiyike:news:7d1bc6ac724b8a7c7e7516a3</guid>
-      <pubDate>Thu, 03 Dec 2026 21:20:00 +0800</pubDate>
-      <category>模型</category>
-      <description>&lt;p&gt;研究者用小型适配器把公开脑电记录映射进 Qwen2.5-7B 第 18 层，读出默念句子。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://ruxytrace.com/research/thought-transfer/"&gt;HN 热议&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>小鹏用世界模型搭建了一座虚拟城市：有时空记忆</title>
-      <link>https://www.qbitai.com/2026/12/514773.html</link>
-      <guid isPermaLink="false">urn:zhiyike:news:adf6f079d8e033cff7ee5385</guid>
-      <pubDate>Thu, 03 Dec 2026 20:28:00 +0800</pubDate>
-      <category>模型</category>
-      <description>&lt;p&gt;小鹏升级驾驶世界模型X-World 1.6，用真实参考约束静态场景，实现时空可控的虚拟城市仿真。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://www.qbitai.com/2026/12/514773.html"&gt;量子位&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>OpenAI 如何衡量对齐：静态评测、部署观察与智能体红队</title>
-      <link>https://openai.com/index/how-we-measure-alignment</link>
-      <guid isPermaLink="false">urn:zhiyike:news:f9fd56c49d4a8a25b39a6c50</guid>
-      <pubDate>Thu, 03 Dec 2026 20:00:00 +0800</pubDate>
-      <category>观点</category>
-      <description>&lt;p&gt;OpenAI 提出三种对齐测量路径，并承认评测结果向真实部署的泛化仍是核心难题。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://openai.com/index/how-we-measure-alignment"&gt;OpenAI&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>ChatGPT在科学前沿：58万条科研消息分析AI如何协助技术发展</title>
-      <link>https://jigou.jiqizhixin.com/articles/2026-12-03-13</link>
-      <guid isPermaLink="false">urn:zhiyike:news:bcf7a74fe4059ee75b396fa6</guid>
-      <pubDate>Thu, 03 Dec 2026 18:35:00 +0800</pubDate>
-      <category>观点</category>
-      <description>&lt;p&gt;OpenAI 用 1819 名科学家的 58 万条消息，量化 ChatGPT 在科研各环节的真实使用&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://jigou.jiqizhixin.com/articles/2026-12-03-13"&gt;机器之心&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Anthropic、OpenAI 等八家科技巨头呼吁紧急升级加密标准</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement</link>
-      <guid isPermaLink="false">urn:zhiyike:news:6b574ec98177eaf6c4ca8b6a</guid>
-      <pubDate>Thu, 03 Dec 2026 18:28:00 +0800</pubDate>
-      <category>事件</category>
-      <description>&lt;p&gt;八家美国科技公司联合支持美国政府后量子加密迁移指引，称威胁紧迫。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"&gt;The Verge&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>OpenAI 基金会投入 1 亿美元启动 Frontier for All，帮非营利组织用上 AI</title>
-      <link>https://openaifoundation.org/news/introducing-frontier-for-all</link>
-      <guid isPermaLink="false">urn:zhiyike:news:596fb161163ebfaa32ea992c</guid>
-      <pubDate>Thu, 03 Dec 2026 18:00:00 +0800</pubDate>
-      <category>事件</category>
-      <description>&lt;p&gt;OpenAI 基金会出资 1 亿美元，以人才、资金和专家支持帮公益组织落地 AI。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://openaifoundation.org/news/introducing-frontier-for-all"&gt;openaifoundation.org&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>OpenAI、Anthropic罕见联手，八大巨头紧急呼吁升级密码体系</title>
-      <link>https://www.ifanr.com/1698121?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-      <guid isPermaLink="false">urn:zhiyike:news:9caab51d4786933c43295dec</guid>
-      <pubDate>Thu, 03 Dec 2026 16:05:00 +0800</pubDate>
-      <category>事件</category>
-      <description>&lt;p&gt;八家科技巨头发联合声明，敦促组织加速迁移至NIST后量子密码标准。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信息源：&lt;/strong&gt;&lt;a href="https://www.ifanr.com/1698121?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign"&gt;爱范儿&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhiyike.cn/"&gt;查看知一刻最新内容&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
