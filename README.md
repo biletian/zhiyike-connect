@@ -1,27 +1,47 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/readme/banner-dark.jpg">
-    <img src="docs/readme/banner-light.jpg" alt="知一刻 solid mark — AI 资讯，一事一卡" width="960">
+    <img src="docs/readme/banner-light.jpg" alt="知一刻 Zhiyike v4.0 — AI 资讯，一事一卡" width="100%">
   </picture>
 </p>
 
-<p align="center"><strong>AI 资讯，一事一卡</strong></p>
+<p align="center">
+  <strong>AI 资讯，一事一卡 · 为个人判断服务，不制造热点</strong>
+</p>
 
-**Zhiyike (知一刻)** is a free, read-only desk for verified Chinese AI news: one card per real event, with sources kept. Use the site, the remote MCP, the Skill, or RSS. No account and no API key.
+<p align="center">
+  <a href="https://zhiyike.cn/">🌐 官网 Site</a> ·
+  <a href="https://zhiyike.cn/daily/">📰 每日日报 Daily</a> ·
+  <a href="https://zhiyike.cn/products/">🧩 产品档案 Products</a> ·
+  <a href="https://zhiyike.cn/concepts/">🧠 概念库 Concepts</a> ·
+  <a href="https://zhiyike.cn/mcp">⚡ MCP</a> ·
+  <a href="https://zhiyike.cn/rss.xml">📡 RSS</a> ·
+  <a href="https://github.com/biletian/awesome-ai-news-sources-zh">📚 176+ 信源清单</a>
+</p>
 
-[Site](https://zhiyike.cn/) · [MCP](https://zhiyike.cn/mcp) · [Skill](https://zhiyike.cn/skills/install.html) · [RSS](https://zhiyike.cn/rss.xml) · [License](LICENSE)
+<p align="center">
+  <a href="https://github.com/biletian/zhiyike-connect/stargazers"><img src="https://img.shields.io/github/stars/biletian/zhiyike-connect?style=flat-square&color=C8252C" alt="GitHub stars"></a>
+  <a href="https://glama.ai/mcp/connectors/cn.zhiyike/zhiyike"><img src="https://glama.ai/mcp/connectors/cn.zhiyike/zhiyike/badges/score.svg" alt="Zhiyike MCP connector"></a>
+  <a href="https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.biletian/zhiyike"><img src="https://img.shields.io/badge/MCP_Registry-io.github.biletian%2Fzhiyike-2ea44f?style=flat-square" alt="MCP Registry"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/biletian/zhiyike-connect?style=flat-square" alt="License: MIT"></a>
+  <a href="https://github.com/biletian/zhiyike-connect/releases/latest"><img src="https://img.shields.io/github/v/release/biletian/zhiyike-connect?style=flat-square" alt="Release"></a>
+</p>
 
-[![GitHub stars](https://img.shields.io/github/stars/biletian/zhiyike-connect?style=flat)](https://github.com/biletian/zhiyike-connect/stargazers)
-[![Zhiyike MCP connector](https://glama.ai/mcp/connectors/cn.zhiyike/zhiyike/badges/score.svg)](https://glama.ai/mcp/connectors/cn.zhiyike/zhiyike)
-[![MCP Registry](https://img.shields.io/badge/MCP_Registry-io.github.biletian%2Fzhiyike-2ea44f)](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.biletian/zhiyike)
-[![License: MIT](https://img.shields.io/github/license/biletian/zhiyike-connect)](LICENSE)
-[![Release](https://img.shields.io/github/v/release/biletian/zhiyike-connect)](https://github.com/biletian/zhiyike-connect/releases/latest)
+---
 
-## Install in one copy
+**知一刻（Zhiyike）** 是一个免费、只读、无需账号与 API Key 的中文 AI 资讯台：每天从 **176+ 公开一手信源** 核实整理 AI 行业动态、产品更新、人物观点与深度概念词条，坚持 **「一事一卡，保留原始出处」**。支持通过 **网页（v4.0）、远程 MCP、Skill 与 RSS** 直接接入你的日常工作流与 AI Agent。
 
-### MCP
+> **Zhiyike (知一刻)** is a free, read-only desk for verified Chinese AI news: one card per real event, with primary sources preserved. Access the v4.0 web desk, remote Streamable HTTP MCP, Skill, or RSS — no account and no API key required.
 
-`https://zhiyike.cn/mcp` · Streamable HTTP · no API key
+---
+
+## ⚡ 10 秒接入 · Install in One Copy
+
+### 1. Remote MCP（推荐 · 零密钥）
+
+`https://zhiyike.cn/mcp` · Streamable HTTP · No API Key
+
+适用于 **Claude Desktop / Cursor / Windsurf / Cherry Studio / Antigravity** 等主流客户端：
 
 ```json
 {
@@ -33,109 +53,117 @@
 }
 ```
 
-If the client requires a transport, add `"type": "http"` on that server (Streamable HTTP, not SSE). Claude Code:
+若客户端需要显式指定传输方式，请添加 `"type": "http"`（Streamable HTTP，非 SSE）。**Claude Code** 一行命令接入：
 
 ```bash
 claude mcp add --transport http zhiyike https://zhiyike.cn/mcp
 ```
 
+也可以直接复制下面这句话发给你的 AI 助手：
+
 > 请帮我添加并连接知一刻只读 MCP，地址：https://zhiyike.cn/mcp，连接方式：Streamable HTTP。
 >
 > 复制即可。保存地址不算接通，客户端列出六个只读工具才算连上。
 
-The site name is `知一刻内容`. A saved URL is connected only when the client lists the six read-only tools.
+### 2. Agent Skill（Python 3.10+）
 
-### Skill
+Skill 不修改你的 MCP 配置，仅需 Python 3.10+ 及访问 `https://zhiyike.cn` 的网络环境（当前打包版本 **v1.2.5**）：
 
-The Skill does not edit your MCP config. It needs Python 3.10+ and network access to `https://zhiyike.cn`.
+- 安装指南：<https://zhiyike.cn/skills/install.html>
+- 官方下载：<https://zhiyike.cn/skills/zhiyike-reader.zip>
+- GitHub Release：<https://github.com/biletian/zhiyike-connect/releases/download/v1.2.5/zhiyike-reader.zip>
+- SHA-256：`78b91793e3fd971e151d332cbd453ce205dcab470f2e43bbe5149b44de8d120f`（8149 bytes）
 
-Packaging release **v1.2.5**. The zip bytes are unchanged from v1.2.4.
+### 3. RSS 订阅
 
-- Install guide: <https://zhiyike.cn/skills/install.html>
-- Zip: <https://zhiyike.cn/skills/zhiyike-reader.zip>
-- Release asset: <https://github.com/biletian/zhiyike-connect/releases/download/v1.2.5/zhiyike-reader.zip>
-- SHA-256: `78b91793e3fd971e151d332cbd453ce205dcab470f2e43bbe5149b44de8d120f` (8149 bytes)
+- 主地址：<https://zhiyike.cn/rss.xml>
+- GitHub 镜像：<https://raw.githubusercontent.com/biletian/zhiyike-connect/main/rss.xml>
 
-The file under `skill/download/` is an older mirror. Install the official zip or the v1.2.5 Release asset.
+---
 
-### RSS
+## ✨ v4.0 全新界面一览 · Interface Showcase
 
-<https://zhiyike.cn/rss.xml> · GitHub mirror: <https://raw.githubusercontent.com/biletian/zhiyike-connect/main/rss.xml>
-
-## What you get
-
-- **One card per event.** Many outlets covering one story become one card, and the sources stay on it.
-- **A desk you can finish.** Verified events, product updates, and a daily or weekly report that keeps its date.
-- **A product library.** Public AI products and their updates stay after the news scroll moves on.
-- **Read-only doors.** The site, MCP, Skill, and RSS serve that same public feed. No account and no API key.
-
-### 中文
-
-- **一事一卡。** 同一事件合并，来源留在卡上。
-- **当天的事，一张卡看懂。** 已核实的动态、产品更新，以及标日期的日报和周报。
-- **产品库会留下。** 公开产品与重要更新不随新闻流消失。
-- **只读，不要密钥。** 网站、MCP、Skill、RSS 读同一套已公开内容。
-
-## Features
-
+### 今日动态 · 轻画廊首页（Verified Daily Feed）
 <p align="center">
-  <img src="docs/readme/home.png" alt="Zhiyike home, 2026-10-29, light mode" width="900">
+  <img src="docs/readme/home.png" alt="知一刻 v4.0 今日动态首页" width="100%">
 </p>
 
-Today's verified feed: one card per event, with sources kept.
+### 核心频道矩阵 · Core Channels
 
+<table>
+  <tr>
+    <td width="50%">
+      <strong>📰 知一刻日报 · 月历回溯 &amp; 一键分享卡</strong><br>
+      每天早 8 点定格一期，支持月历按期检索，一键生成微信长图与小红书 3:4 组图。<br><br>
+      <img src="docs/readme/daily.png" alt="知一刻 v4.0 日报与月历选择器" width="100%">
+    </td>
+    <td width="50%">
+      <strong>📄 单条深读 · 一事一卡 &amp; 关键细节拆解</strong><br>
+      保留全部原始出处链接，提炼核心要点、关键细节与受众判断，支持一键生成高清分享卡。<br><br>
+      <img src="docs/readme/detail.png" alt="知一刻 v4.0 单条新闻详情页" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <strong>🧩 AI 产品档案 · 115+ 厂商时间线</strong><br>
+      把散落在新闻流里的模型与产品更新沉淀到对应厂商名下，随时追溯历史版本。<br><br>
+      <img src="docs/readme/products.png" alt="知一刻 v4.0 AI 产品档案" width="100%">
+    </td>
+    <td width="50%">
+      <strong>🧠 AI 概念库 · 61 篇五步聊透词条</strong><br>
+      从大白话定义、运作机制、现实应用、避坑对比到关联图谱，系统化拆解核心 AI 术语。<br><br>
+      <img src="docs/readme/concepts.png" alt="知一刻 v4.0 AI 概念库" width="100%">
+    </td>
+  </tr>
+</table>
+
+### MCP / Skill / RSS 可视化接入中心
 <p align="center">
-  <img src="docs/readme/detail.png" alt="Zhiyike story card, 2026-10-29, light mode" width="900">
+  <img src="docs/readme/connect.png" alt="知一刻 v4.0 MCP 接入页" width="100%">
 </p>
 
-A story card: the claim, the sources, and a one-minute read.
+---
 
-<p align="center">
-  <img src="docs/readme/daily.png" alt="Zhiyike daily report, 2026-10-29, light mode" width="900">
-</p>
+## 🏗️ 核实与去重架构 · How It Works
 
-The daily issue keeps its date and its edition number.
+```mermaid
+flowchart LR
+    A["176+ 公开信源<br/>官网 / X / 媒体 / 论文 / GitHub"] --> B["内容清洗与软文拦截<br/>去标题党 / 挡水文与展会通稿"]
+    B --> C["72h 跨天事件去重<br/>中英文品牌别名归一化 + 语义裁判"]
+    C --> D["逐条原文核实<br/>核对时间、数据与原始出处"]
+    D --> E["一事一卡公开库<br/>Web v4 · MCP · Skill · RSS"]
+```
 
-<p align="center">
-  <img src="docs/readme/products.png" alt="Zhiyike product library, 2026-10-29, light mode" width="900">
-</p>
+- **一事一卡（One Card Per Event）**：多家媒体报道同一事件自动归并成一张卡片，只补充新事实与出处，不刷屏重复。
+- **宁缺毋滥（Strict Verification Gate）**：未读到原文、事实冲突、纯公关通稿或无实质信息的条目留在内部队列，不进入公开站与 MCP。
+- **纯粹只读（Read-Only & Zero-Key）**：MCP、Skill、RSS 与网站共享同一套公开核实数据，无需登录，不会修改任何数据。
 
-The product library keeps updates on the product, not only in the news scroll.
+---
 
-## How it works
+## 🛠️ 6 个只读 MCP 工具 · MCP Tools
 
-Public items pass a short gate. Candidates come from public sites and feeds, and only AI-related ones stay. The body is checked against the source. The same event is merged into one card; a new source adds a fact or only another citation. Failed reads and conflicts stay internal, off the site, MCP, Skill, and RSS. Those doors are read-only: they cannot edit the feed, see accounts, or start a model run.
+| Tool | 说明（中文） | Description (EN) | Access |
+| :--- | :--- | :--- | :--- |
+| `list_news` | 按日期或关键词检索已核实 AI 新闻 | Published news by date or keyword | `read-only` |
+| `get_news_detail` | 获取单条事件完整正文、要点与全部出处 | One story plus all primary sources | `read-only` |
+| `search_library` | 检索公开 AI 产品档案与 61 篇深度概念词条 | Public AI products or concepts | `read-only` |
+| `list_reports` | 获取每日/每周/每月简报期号索引 | Daily, weekly & monthly report index | `read-only` |
+| `get_report` | 读取指定一期完整日报或周报内容 | Full content of one report issue | `read-only` |
+| `github_trending` | 获取每日/每周 GitHub AI 开源热榜快照 | Saved GitHub AI day/week snapshot | `read-only` |
 
-### 中文
+---
 
-公开来源里收集候选，读正文，核对时间和关键事实。
-同一件事并成一张卡；没通过核实的不进入公开页。
-MCP、Skill 和 RSS 只读这套内容，不能改，也不能看账号。
+## 🔗 相关链接 · Links & Related
 
-## Tools
+- **知一刻官网**：<https://zhiyike.cn/>
+- **176+ 中文 AI 信源清单（CC0 开源）**：[biletian/awesome-ai-news-sources-zh](https://github.com/biletian/awesome-ai-news-sources-zh)
+- **Official MCP Registry**：<https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.biletian/zhiyike>（`io.github.biletian/zhiyike`）
+- **Glama MCP Directory**：<https://glama.ai/mcp/connectors/cn.zhiyike/zhiyike>
+- **Showcase Page · 展示页**：<https://biletian.github.io/zhiyike-connect/>
+- **Release v1.2.5**：<https://github.com/biletian/zhiyike-connect/releases/tag/v1.2.5>
 
-| Tool | One line | Access |
-| --- | --- | --- |
-| `list_news` | Published news by date or keyword. | read-only |
-| `get_news_detail` | One story plus its sources. | read-only |
-| `search_library` | Public AI products or concepts. | read-only |
-| `list_reports` | Daily and weekly report index. | read-only |
-| `get_report` | One daily or weekly issue. | read-only |
-| `github_trending` | Saved GitHub AI day or week snapshot. | read-only |
+---
 
-## Links
-
-- Site: <https://zhiyike.cn/>
-- MCP Registry: <https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.biletian/zhiyike> (`io.github.biletian/zhiyike`)
-- Glama: <https://glama.ai/mcp/connectors/cn.zhiyike/zhiyike>
-- Release v1.2.5: <https://github.com/biletian/zhiyike-connect/releases/tag/v1.2.5>
-- Skill zip: <https://zhiyike.cn/skills/zhiyike-reader.zip> · <https://github.com/biletian/zhiyike-connect/releases/download/v1.2.5/zhiyike-reader.zip> · SHA-256 `78b91793e3fd971e151d332cbd453ce205dcab470f2e43bbe5149b44de8d120f`
-
-## Star history
+## 📈 Star History
 
 [![Star History Chart](https://api.star-history.com/svg?repos=biletian/zhiyike-connect&type=Date)](https://www.star-history.com/#biletian/zhiyike-connect&Date)
-
-## Related · 相关
-
-- [awesome-ai-news-sources-zh](https://github.com/biletian/awesome-ai-news-sources-zh) — 中文 AI 资讯信源清单 · Curated AI news sources read daily by Zhiyike (CC0)
-- [Showcase page · 展示页](https://biletian.github.io/zhiyike-connect/)
