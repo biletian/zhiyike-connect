@@ -67,11 +67,11 @@ claude mcp add --transport http zhiyike https://zhiyike.cn/mcp
 
 ### 2. Agent Skill（Python 3.10+）
 
-Skill 不修改你的 MCP 配置，仅需 Python 3.10+ 及访问 `https://zhiyike.cn` 的网络环境（当前打包版本 **v1.2.5**）：
+Skill 不修改你的 MCP 配置，仅需 Python 3.10+ 及访问 `https://zhiyike.cn` 的网络环境（当前发布版本 **v1.3.0**）：
 
 - 安装指南：<https://zhiyike.cn/skills/install.html>
 - 官方下载：<https://zhiyike.cn/skills/zhiyike-reader.zip>
-- GitHub Release：<https://github.com/biletian/zhiyike-connect/releases/download/v1.2.5/zhiyike-reader.zip>
+- GitHub Release：<https://github.com/biletian/zhiyike-connect/releases/download/v1.3.0/zhiyike-reader.zip>
 - SHA-256：`78b91793e3fd971e151d332cbd453ce205dcab470f2e43bbe5149b44de8d120f`（8149 bytes）
 
 ### 3. RSS 订阅
@@ -160,7 +160,7 @@ flowchart LR
 - **Official MCP Registry**：<https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.biletian/zhiyike>（`io.github.biletian/zhiyike`）
 - **Glama MCP Directory**：<https://glama.ai/mcp/connectors/cn.zhiyike/zhiyike>
 - **Showcase Page · 展示页**：<https://biletian.github.io/zhiyike-connect/>
-- **Release v1.2.5**：<https://github.com/biletian/zhiyike-connect/releases/tag/v1.2.5>
+- **Release v1.3.0**：<https://github.com/biletian/zhiyike-connect/releases/tag/v1.3.0>
 
 ---
 
