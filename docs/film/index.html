@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>咖啡还热着。｜知一刻宣传片</title>
+  <meta name="description" content="用一杯咖啡的时间，看知一刻如何整理 AI 新闻、日报与官方文档，如何接入 MCP、Skill 和 RSS。">
+  <meta property="og:title" content="咖啡还热着。｜知一刻 60 秒宣传片">
+  <meta property="og:image" content="https://biletian.github.io/zhiyike-connect/film/cover.jpg">
+  <link rel="icon" href="../readme/logo.png">
+  <link rel="stylesheet" href="film.css">
+  <script defer src="lib/hls.light.min.js"></script>
+  <script defer src="film.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <a href="https://zhiyike.cn/" class="brand"><img src="../readme/logo.png" width="36" height="36" alt="">知一刻</a>
+      <a href="https://zhiyike.cn/" class="site">zhiyike.cn <span aria-hidden="true">↗</span></a>
+    </header>
+    <h1 class="sr-only">知一刻宣传片《咖啡还热着》</h1>
+    <div class="screen">
+      <video playsinline preload="none" controlslist="nodownload noremoteplayback" disableremoteplayback disablepictureinpicture
+             aria-label="知一刻宣传片《咖啡还热着》，时长一分钟"></video>
+      <button id="cover" type="button" aria-label="播放知一刻宣传片《咖啡还热着》，60 秒">
+        <span class="title"><img src="title.png" alt="咖啡还热着。" draggable="false"></span>
+        <span class="cta">
+          <svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 3.6Q4 .9 6.4 2.2L17 8.6Q19.2 10 17 11.4L6.4 17.8Q4 19.1 4 16.4Z" fill="currentColor"/></svg>
+          <span id="action">播放宣传片</span><span class="time">01:00</span>
+        </span>
+      </button>
+      <noscript>请启用 JavaScript 播放影片。</noscript>
+    </div>
+    <p id="status" role="status"></p>
+    <nav aria-label="跳到影片片段">
+      <button type="button" data-start="4"><span>00:04</span>今日要闻</button>
+      <button type="button" data-start="11.5"><span>00:12</span>日报分享</button>
+      <button type="button" data-start="24.5"><span>00:25</span>官方文档</button>
+      <button type="button" data-start="37.8"><span>00:38</span>MCP 与 Skill</button>
+      <button type="button" data-start="46.75"><span>00:47</span>RSS 与 Folo</button>
+    </nav>
+  </main>
+</body>
+</html>
