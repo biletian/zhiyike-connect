@@ -67,11 +67,11 @@ claude mcp add --transport http zhiyike https://zhiyike.cn/mcp
 
 ### 2. Agent Skill（Python 3.10+）
 
-Skill 不修改你的 MCP 配置，仅需 Python 3.10+ 及访问 `https://zhiyike.cn` 的网络环境（当前发布版本 **v1.3.0**）：
+Skill 不修改你的 MCP 配置，仅需 Python 3.10+ 及访问 `https://zhiyike.cn` 的网络环境。v1.3.1 仅修复 RSS，已安装的 Skill 无需更新。
 
 - 安装指南：<https://zhiyike.cn/skills/install.html>
 - 官方下载：<https://zhiyike.cn/skills/zhiyike-reader.zip>
-- GitHub Release：<https://github.com/biletian/zhiyike-connect/releases/download/v1.3.0/zhiyike-reader.zip>
+- [从 GitHub 下载 Skill](https://github.com/biletian/zhiyike-connect/releases/download/v1.3.1/zhiyike-reader.zip)
 - SHA-256：`78b91793e3fd971e151d332cbd453ce205dcab470f2e43bbe5149b44de8d120f`（8149 bytes）
 
 ### 3. RSS 订阅
@@ -79,7 +79,7 @@ Skill 不修改你的 MCP 配置，仅需 Python 3.10+ 及访问 `https://zhiyik
 - 推荐订阅 <https://zhiyike.cn/rss.xml>
 - [GitHub 备用地址](https://raw.githubusercontent.com/biletian/zhiyike-connect/main/rss.xml) 可能稍晚更新，两个地址选一个即可。
 
-**2026-12-14 更新**　修复了部分阅读器只显示一句摘要、文末链接打开首页的问题。
+**v1.3.1 · 2026-12-14**　修复了部分阅读器只显示一句摘要、文末链接打开首页的问题。
 
 在 Folo 的文章列表里选中新闻，就能在阅读区直接看知一刻的解读和核心要点。有配图的新闻也会显示图片。点击「信息源」可读发布者原文，点击文末「在知一刻查看完整卡片」可打开这条新闻的详情页。
 
@@ -168,7 +168,7 @@ flowchart LR
 - **Official MCP Registry**：<https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.biletian/zhiyike>（`io.github.biletian/zhiyike`）
 - **Glama MCP Directory**：<https://glama.ai/mcp/connectors/cn.zhiyike/zhiyike>
 - **Showcase Page · 展示页**：<https://biletian.github.io/zhiyike-connect/>
-- **Release v1.3.0**：<https://github.com/biletian/zhiyike-connect/releases/tag/v1.3.0>
+- [**Release v1.3.1 · RSS 图文与详情链接修复**](https://github.com/biletian/zhiyike-connect/releases/tag/v1.3.1)
 
 ---
 
