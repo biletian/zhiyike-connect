@@ -76,8 +76,16 @@ Skill 不修改你的 MCP 配置，仅需 Python 3.10+ 及访问 `https://zhiyik
 
 ### 3. RSS 订阅
 
-- 主地址：<https://zhiyike.cn/rss.xml>
-- GitHub 镜像：<https://raw.githubusercontent.com/biletian/zhiyike-connect/main/rss.xml>
+- 推荐订阅 <https://zhiyike.cn/rss.xml>
+- [GitHub 备用地址](https://raw.githubusercontent.com/biletian/zhiyike-connect/main/rss.xml) 可能稍晚更新，两个地址选一个即可。
+
+**2026-12-14 更新**　修复了部分阅读器只显示一句摘要、文末链接打开首页的问题。
+
+在 Folo 的文章列表里选中新闻，就能在阅读区直接看知一刻的解读和核心要点。有配图的新闻也会显示图片。点击「信息源」可读发布者原文，点击文末「在知一刻查看完整卡片」可打开这条新闻的详情页。
+
+**已订阅的用户无需重新订阅。** 订阅地址和文章编号保持不变。Folo 已保存的旧文章可能仍显示短版，可以打开一篇新收到的新闻查看效果。
+
+> **RSS update · Dec 14, 2026** — Read Zhiyike’s analysis, key points and available images directly in Folo. The source link opens the publisher’s article. The footer now opens the matching Zhiyike story. Keep your existing subscription. Older entries may still show the short summary.
 
 ---
 
