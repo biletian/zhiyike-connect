@@ -16,7 +16,8 @@
   <a href="https://zhiyike.cn/concepts/">🧠 概念库 Concepts</a> ·
   <a href="https://zhiyike.cn/mcp">⚡ MCP</a> ·
   <a href="https://zhiyike.cn/rss.xml">📡 RSS</a> ·
-  <a href="https://github.com/biletian/awesome-ai-news-sources-zh">📚 176+ 信源清单</a>
+  <a href="https://zhiyike.cn/podcast.xml">🎙️ 播客 Podcast</a> ·
+  <a href="https://github.com/biletian/awesome-ai-news-sources-zh">📚 193+ 信源清单</a>
 </p>
 
 <p align="center">
@@ -29,9 +30,9 @@
 
 ---
 
-**知一刻（Zhiyike）** 是一个免费、只读、无需账号与 API Key 的中文 AI 资讯台：每天从 **176+ 公开一手信源** 核实整理 AI 行业动态、产品更新、人物观点与深度概念词条，坚持 **「一事一卡，保留原始出处」**。支持通过 **网页（v4.0）、远程 MCP、Skill 与 RSS** 直接接入你的日常工作流与 AI Agent。
+**知一刻（Zhiyike）** 是一个免费、只读、无需账号与 API Key 的中文 AI 资讯台：每天从 **193+ 公开一手信源** 核实整理 AI 行业动态、产品更新、官方文档与深度概念词条，坚持 **「一事一卡，保留原始出处」**。支持中、英、日、韩四语阅读，可通过 **网页（v4.3）、《知一刻早咖啡》每日播客、远程 MCP、Skill 与 RSS** 直接接入你的日常工作流与 AI Agent。
 
-> **Zhiyike (知一刻)** is a free, read-only desk for verified Chinese AI news: one card per real event, with primary sources preserved. Access the v4.0 web desk, remote Streamable HTTP MCP, Skill, or RSS — no account and no API key required.
+> **Zhiyike (知一刻)** is a free, read-only desk for verified AI news (ZH/EN/JA/KO): one card per real event, with primary sources preserved. Access the web desk, daily AI Morning Espresso podcast, remote Streamable HTTP MCP, Skill, or RSS — no account and no API key required.
 
 <p align="center">
   <a href="https://biletian.github.io/zhiyike-connect/film/"><img src="docs/film/cover.jpg" alt="播放知一刻 60 秒宣传片《咖啡还热着》" width="100%"></a>
@@ -93,6 +94,14 @@ Skill 不修改你的 MCP 配置，仅需 Python 3.10+ 及访问 `https://zhiyik
 
 > **RSS update · Dec 14, 2026** — Read Zhiyike’s analysis, key points and available images directly in Folo. The source link opens the publisher’s article. The footer now opens the matching Zhiyike story. Keep your existing subscription. Older entries may still show the short summary.
 
+### 4. 《知一刻早咖啡》播客订阅 · Daily Podcast RSS
+
+- **播客 RSS 地址**：<https://zhiyike.cn/podcast.xml>
+- **更新时间**：每个工作日早上 `08:20`（北京时间）准时更新，每期约 8 分钟（5 条高密度 AI 科技短讯 + 1 个深度轻解读）。
+- **收听方式**：可直接在 [知一刻首页](https://zhiyike.cn/) 右上角黑胶唱机卡片收听（支持跨页悬浮连续播放），或将上述 RSS 地址粘贴到 **苹果播客（Apple Podcasts）、小宇宙、Pocket Casts、Overcast** 等播客客户端订阅。
+
+> **Daily AI Podcast (`Morning Espresso`)** — New 8-minute Mandarin AI briefing every weekday at 08:20 (UTC+8): 5 high-signal AI news updates plus 1 focused deep dive. Listen on [zhiyike.cn](https://zhiyike.cn/) or subscribe via `https://zhiyike.cn/podcast.xml` in Apple Podcasts / Pocket Casts.
+
 ---
 
 ## ✨ v4.0 全新界面一览 · Interface Showcase
@@ -142,10 +151,10 @@ Skill 不修改你的 MCP 配置，仅需 Python 3.10+ 及访问 `https://zhiyik
 
 ```mermaid
 flowchart LR
-    A["176+ 公开信源<br/>官网 / X / 媒体 / 论文 / GitHub"] --> B["内容清洗与软文拦截<br/>去标题党 / 挡水文与展会通稿"]
+    A["193+ 公开信源<br/>官网 / X / 媒体 / 论文 / GitHub"] --> B["内容清洗与软文拦截<br/>去标题党 / 挡水文与展会通稿"]
     B --> C["72h 跨天事件去重<br/>中英文品牌别名归一化 + 语义裁判"]
     C --> D["逐条原文核实<br/>核对时间、数据与原始出处"]
-    D --> E["一事一卡公开库<br/>Web v4 · MCP · Skill · RSS"]
+    D --> E["一事一卡公开库<br/>Web · Podcast · MCP · Skill · RSS"]
 ```
 
 - **一事一卡（One Card Per Event）**：多家媒体报道同一事件自动归并成一张卡片，只补充新事实与出处，不刷屏重复。
@@ -170,7 +179,8 @@ flowchart LR
 ## 🔗 相关链接 · Links & Related
 
 - **知一刻官网**：<https://zhiyike.cn/>
-- **176+ 中文 AI 信源清单（CC0 开源）**：[biletian/awesome-ai-news-sources-zh](https://github.com/biletian/awesome-ai-news-sources-zh)
+- **《知一刻早咖啡》播客 RSS**：<https://zhiyike.cn/podcast.xml>
+- **193+ 中文 AI 信源清单（CC0 开源）**：[biletian/awesome-ai-news-sources-zh](https://github.com/biletian/awesome-ai-news-sources-zh)
 - **Official MCP Registry**：<https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.biletian/zhiyike>（`io.github.biletian/zhiyike`）
 - **Glama MCP Directory**：<https://glama.ai/mcp/connectors/cn.zhiyike/zhiyike>
 - **Showcase Page · 展示页**：<https://biletian.github.io/zhiyike-connect/>
