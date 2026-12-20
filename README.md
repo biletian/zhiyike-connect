@@ -35,9 +35,9 @@
 > **Zhiyike (知一刻)** is a free, read-only desk for verified AI news (ZH/EN/JA/KO): one card per real event, with primary sources preserved. Access the web desk, daily AI Morning Espresso podcast, remote Streamable HTTP MCP, Skill, or RSS — no account and no API key required.
 
 <p align="center">
-  <a href="https://biletian.github.io/zhiyike-connect/film/"><img src="docs/film/cover.jpg" alt="播放知一刻 60 秒宣传片《咖啡还热着》" width="100%"></a>
+  <a href="https://biletian.github.io/zhiyike-connect/film/"><img src="docs/film/cover.jpg" alt="播放知一刻宣传片《咖啡还热着》（01:50）" width="100%"></a>
   <br>
-  <a href="https://biletian.github.io/zhiyike-connect/film/">观看知一刻宣传片《咖啡还热着》 · Watch the 60-second film</a>
+  <a href="https://biletian.github.io/zhiyike-connect/film/">观看知一刻宣传片《咖啡还热着》 · 01:50 · Watch the film</a>
 </p>
 
 ---

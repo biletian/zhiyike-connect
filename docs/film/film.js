@@ -3,7 +3,7 @@ const cover = document.getElementById('cover');
 const action = document.getElementById('action');
 const statusLine = document.getElementById('status');
 const chapters = Array.from(document.querySelectorAll('[data-start]'));
-const playlist = 'stream/index.m3u8';
+const playlist = 'stream/index.m3u8?v=110';
 let stream;
 let target = 0;
 let loading = false;
@@ -77,7 +77,7 @@ video.addEventListener('playing', () => {
 video.addEventListener('timeupdate', () => {
   const current = chapters.filter(button => Number(button.dataset.start) <= video.currentTime).pop();
   for (const button of chapters) {
-    if (button === current && video.currentTime < 54) button.setAttribute('aria-current', 'true');
+    if (button === current && video.currentTime < 104) button.setAttribute('aria-current', 'true');
     else button.removeAttribute('aria-current');
   }
 });
