@@ -28,6 +28,8 @@
   <a href="https://github.com/biletian/zhiyike-connect/releases/latest"><img src="https://img.shields.io/github/v/release/biletian/zhiyike-connect?style=flat-square" alt="Release"></a>
 </p>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-biletian-zhiyike-connect-da330d36/badge.svg)](https://www.tensorblock.co/mcp/servers/github-biletian-zhiyike-connect-da330d36)
+
 ---
 
 **知一刻（Zhiyike）** 是一个免费、只读、无需账号与 API Key 的中文 AI 资讯台：每天从 **193+ 公开一手信源** 核实整理 AI 行业动态、产品更新、官方文档与深度概念词条，坚持 **「一事一卡，保留原始出处」**。支持中、英、日、韩四语阅读，可通过 **网页（v4.3）、《知一刻早咖啡》每日播客、远程 MCP、Skill 与 RSS** 直接接入你的日常工作流与 AI Agent。
