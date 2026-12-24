@@ -11,13 +11,14 @@
 
 <p align="center">
   <a href="https://zhiyike.cn/">🌐 官网 Site</a> ·
+  <a href="https://zhiyike.cn/2026/">⏳ 2026 年度时间轴 Timeline</a> ·
   <a href="https://zhiyike.cn/daily/">📰 每日日报 Daily</a> ·
   <a href="https://zhiyike.cn/products/">🧩 产品档案 Products</a> ·
   <a href="https://zhiyike.cn/concepts/">🧠 概念库 Concepts</a> ·
   <a href="https://zhiyike.cn/mcp">⚡ MCP</a> ·
   <a href="https://zhiyike.cn/rss.xml">📡 RSS</a> ·
   <a href="https://zhiyike.cn/podcast.xml">🎙️ 播客 Podcast</a> ·
-  <a href="https://github.com/biletian/awesome-ai-news-sources-zh">📚 193+ 信源清单</a>
+  <a href="https://github.com/biletian/awesome-ai-news-sources-zh">📚 195+ 信源清单</a>
 </p>
 
 <p align="center">
@@ -32,9 +33,9 @@
 
 ---
 
-**知一刻（Zhiyike）** 是一个免费、只读、无需账号与 API Key 的中文 AI 资讯台：每天从 **193+ 公开一手信源** 核实整理 AI 行业动态、产品更新、官方文档与深度概念词条，坚持 **「一事一卡，保留原始出处」**。支持中、英、日、韩四语阅读，可通过 **网页（v4.3）、《知一刻早咖啡》每日播客、远程 MCP、Skill 与 RSS** 直接接入你的日常工作流与 AI Agent。
+**知一刻（Zhiyike）** 是一个免费、只读、无需账号与 API Key 的中文 AI 资讯台：每天从 **195+ 公开一手信源** 核实整理 AI 行业动态、产品更新、官方文档与深度概念词条，坚持 **「一事一卡，保留原始出处」**。支持中、英、日、韩四语阅读，可通过 **网页（v4.4）、《2026 AI 圈大事件全景时间轴》年度特辑、《知一刻早咖啡》每日播客、远程 MCP、Skill 与 RSS** 直接接入你的日常工作流与 AI Agent。
 
-> **Zhiyike (知一刻)** is a free, read-only desk for verified AI news (ZH/EN/JA/KO): one card per real event, with primary sources preserved. Access the web desk, daily AI Morning Espresso podcast, remote Streamable HTTP MCP, Skill, or RSS — no account and no API key required.
+> **Zhiyike (知一刻)** is a free, read-only desk for verified AI news (ZH/EN/JA/KO): one card per real event, with primary sources preserved. Explore the web desk (v4.4), the interactive [2026 AI Chronicle Timeline](https://zhiyike.cn/2026/), daily AI Morning Espresso podcast, remote Streamable HTTP MCP, Skill, or RSS — no account and no API key required.
 
 <p align="center">
   <a href="https://biletian.github.io/zhiyike-connect/film/"><img src="docs/film/cover.jpg" alt="播放知一刻宣传片《咖啡还热着》（01:50）" width="100%"></a>
@@ -106,11 +107,17 @@ Skill 不修改你的 MCP 配置，仅需 Python 3.10+ 及访问 `https://zhiyik
 
 ---
 
-## ✨ v4.0 全新界面一览 · Interface Showcase
+## ✨ v4.4 全新界面一览 · Interface Showcase
 
 ### 今日动态 · 轻画廊首页（Verified Daily Feed）
 <p align="center">
-  <img src="docs/readme/home.png" alt="知一刻 v4.0 今日动态首页" width="100%">
+  <img src="docs/readme/home.png" alt="知一刻 v4.4 今日动态首页（含 2026 年度特辑封面与早咖啡播客）" width="100%">
+</p>
+
+### ⏳ 《2026 AI 圈大事件全景时间轴》年度特辑 · [zhiyike.cn/2026/](https://zhiyike.cn/2026/)
+> 25 项现象级大事件 · 105 个多源核验节点 · 31 家官方品牌徽标 · 支持月份/阵营/关键词交互筛选、因果脉络翻阅与 3200px 超清全景长图保存。
+<p align="center">
+  <a href="https://zhiyike.cn/2026/"><img src="docs/readme/timeline-2026.png" alt="2026 AI 圈大事件全景时间轴｜知一刻年度全景特辑" width="100%"></a>
 </p>
 
 ### 核心频道矩阵 · Core Channels
@@ -181,8 +188,9 @@ flowchart LR
 ## 🔗 相关链接 · Links & Related
 
 - **知一刻官网**：<https://zhiyike.cn/>
+- **《2026 AI 圈大事件全景时间轴》年度特辑**：<https://zhiyike.cn/2026/>
 - **《知一刻早咖啡》播客 RSS**：<https://zhiyike.cn/podcast.xml>
-- **193+ 中文 AI 信源清单（CC0 开源）**：[biletian/awesome-ai-news-sources-zh](https://github.com/biletian/awesome-ai-news-sources-zh)
+- **195+ 中文 AI 信源清单（CC0 开源）**：[biletian/awesome-ai-news-sources-zh](https://github.com/biletian/awesome-ai-news-sources-zh)
 - **Official MCP Registry**：<https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.biletian/zhiyike>（`io.github.biletian/zhiyike`）
 - **Glama MCP Directory**：<https://glama.ai/mcp/connectors/cn.zhiyike/zhiyike>
 - **Showcase Page · 展示页**：<https://biletian.github.io/zhiyike-connect/>
